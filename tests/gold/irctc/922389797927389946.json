@@ -1,0 +1,178 @@
+{
+ "kind": "booking_notice",
+ "summary": "HSC booking times for 21 Dec sailings.",
+ "coverage_from": null,
+ "coverage_to": null,
+ "vessels_covered": [],
+ "vessel_days": [
+  {
+   "vessel": "HSC Cheriyapani",
+   "date": "2026-12-21",
+   "status": "scheduled",
+   "calls": [
+    {
+     "port": "KVT",
+     "arr": null,
+     "dep": "06:30"
+    },
+    {
+     "port": "AGT",
+     "arr": null,
+     "dep": null
+    },
+    {
+     "port": "AMN",
+     "arr": null,
+     "dep": null
+    },
+    {
+     "port": "AGT",
+     "arr": null,
+     "dep": null
+    },
+    {
+     "port": "KVT",
+     "arr": null,
+     "dep": null
+    }
+   ],
+   "note": null
+  },
+  {
+   "vessel": "HSC Valiyapani",
+   "date": "2026-12-21",
+   "status": "scheduled",
+   "calls": [
+    {
+     "port": "KLP",
+     "arr": null,
+     "dep": null
+    },
+    {
+     "port": "KOCHI",
+     "arr": null,
+     "dep": null
+    }
+   ],
+   "note": null
+  },
+  {
+   "vessel": "HSC Skip Jack",
+   "date": "2026-12-21",
+   "status": "scheduled",
+   "calls": [
+    {
+     "port": "KVT",
+     "arr": null,
+     "dep": null
+    },
+    {
+     "port": "AND",
+     "arr": null,
+     "dep": null
+    },
+    {
+     "port": "KVT",
+     "arr": null,
+     "dep": null
+    }
+   ],
+   "note": null
+  },
+  {
+   "vessel": "HSC Blue Marlin",
+   "date": "2026-12-21",
+   "status": "scheduled",
+   "calls": [
+    {
+     "port": "KVT",
+     "arr": null,
+     "dep": null
+    },
+    {
+     "port": "AMN",
+     "arr": null,
+     "dep": null
+    },
+    {
+     "port": "BTR",
+     "arr": null,
+     "dep": null
+    },
+    {
+     "port": "KVT",
+     "arr": null,
+     "dep": null
+    }
+   ],
+   "note": null
+  },
+  {
+   "vessel": "HSC Black Marlin",
+   "date": "2026-12-21",
+   "status": "scheduled",
+   "calls": [
+    {
+     "port": "AND",
+     "arr": null,
+     "dep": null
+    },
+    {
+     "port": "KLP",
+     "arr": null,
+     "dep": null
+    },
+    {
+     "port": "KVT",
+     "arr": null,
+     "dep": null
+    }
+   ],
+   "note": null
+  }
+ ],
+ "changes": [],
+ "bookings": [
+  {
+   "vessel": "HSC Cheriyapani",
+   "service_date": "2026-12-21",
+   "route": "KVT-AGT-AMN-AGT-KVT",
+   "opens_at": "2026-12-20T16:00",
+   "quota": "general",
+   "notes": null
+  },
+  {
+   "vessel": "HSC Valiyapani",
+   "service_date": "2026-12-21",
+   "route": "KLP-KOCHI",
+   "opens_at": "2026-12-20T16:15",
+   "quota": "general",
+   "notes": null
+  },
+  {
+   "vessel": "HSC Skip Jack",
+   "service_date": "2026-12-21",
+   "route": "KVT-AND-KVT",
+   "opens_at": "2026-12-20T16:30",
+   "quota": "general",
+   "notes": null
+  },
+  {
+   "vessel": "HSC Blue Marlin",
+   "service_date": "2026-12-21",
+   "route": "KVT-AMN-BTR-KVT",
+   "opens_at": "2026-12-20T16:45",
+   "quota": "general",
+   "notes": null
+  },
+  {
+   "vessel": "HSC Black Marlin",
+   "service_date": "2026-12-21",
+   "route": "AND-KLP-KVT",
+   "opens_at": "2026-12-20T17:00",
+   "quota": "general",
+   "notes": null
+  }
+ ],
+ "movements": []
+}

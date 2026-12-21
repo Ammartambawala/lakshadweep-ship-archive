@@ -2,3 +2,6 @@ __pycache__/
 *.pyc
 *.tmp
 summary.txt
+lakshadweep.sqlite
+extract.txt
+eval/runs/

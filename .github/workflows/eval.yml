@@ -1,0 +1,53 @@
+name: Extraction eval
+
+# Runs the models against the hand-checked answers in tests/gold and prints the
+# score table in the run summary. Costs well under $1 per run.
+on:
+  workflow_dispatch:
+    inputs:
+      models:
+        description: Comma-separated model ids
+        default: claude-haiku-5-5,claude-sonnet-5-5
+  push:
+    branches: ["claude/**"]
+    paths: ["extractor/prompts.py", "extractor/eval.py", "tests/gold/**"]
+
+permissions:
+  contents: read
+
+jobs:
+  eval:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: command -v pdftotext || (sudo apt-get update -q && sudo apt-get install -y -q poppler-utils)
+      - name: Run eval
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          if [ -z "$ANTHROPIC_API_KEY" ]; then echo "::warning::ANTHROPIC_API_KEY secret not set; skipping."; exit 0; fi
+          python -m extractor.eval --models "${{ inputs.models || 'claude-haiku-5-5,claude-sonnet-5-5' }}"
+          cat eval/report.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: eval
+          path: eval/
+          if-no-files-found: ignore
+
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt pytest
+      - run: python -m pytest -q tests

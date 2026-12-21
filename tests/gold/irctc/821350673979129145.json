@@ -1,0 +1,11 @@
+{
+ "kind": "fares_or_rules",
+ "summary": "No sailings.",
+ "coverage_from": null,
+ "coverage_to": null,
+ "vessels_covered": [],
+ "vessel_days": [],
+ "changes": [],
+ "bookings": [],
+ "movements": []
+}

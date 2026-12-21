@@ -1,0 +1,533 @@
+{
+ "kind": "full_schedule",
+ "summary": "Ship schedule 21 Dec 2026 - 1 Jan 2027.",
+ "coverage_from": "2026-12-21",
+ "coverage_to": "2027-01-01",
+ "vessels_covered": [
+  "MV Lakshadweep Sea",
+  "MV Lagoons",
+  "MV Corals"
+ ],
+ "vessel_days": [
+  {
+   "vessel": "MV Lakshadweep Sea",
+   "date": "2026-12-21",
+   "status": "scheduled",
+   "calls": [
+    {
+     "port": "BTR",
+     "arr": "07:00",
+     "dep": "08:30"
+    },
+    {
+     "port": "CHT",
+     "arr": "11:00",
+     "dep": "13:30"
+    },
+    {
+     "port": "KLT",
+     "arr": "15:30",
+     "dep": null
+    }
+   ],
+   "note": null
+  },
+  {
+   "vessel": "MV Lagoons",
+   "date": "2026-12-21",
+   "status": "scheduled",
+   "calls": [
+    {
+     "port": "MCY",
+     "arr": "08:00",
+     "dep": "13:00"
+    }
+   ],
+   "note": null
+  },
+  {
+   "vessel": "MV Corals",
+   "date": "2026-12-21",
+   "status": "scheduled",
+   "calls": [
+    {
+     "port": "KOCHI",
+     "arr": "07:00",
+     "dep": null
+    }
+   ],
+   "note": null
+  },
+  {
+   "vessel": "MV Lakshadweep Sea",
+   "date": "2026-12-22",
+   "status": "scheduled",
+   "calls": [
+    {
+     "port": "KOCHI",
+     "arr": "07:00",
+     "dep": null
+    }
+   ],
+   "note": null
+  },
+  {
+   "vessel": "MV Lagoons",
+   "date": "2026-12-22",
+   "status": "scheduled",
+   "calls": [
+    {
+     "port": "AGT",
+     "arr": "08:00",
+     "dep": "11:00"
+    },
+    {
+     "port": "KVT",
+     "arr": "14:00",
+     "dep": "16:00"
+    }
+   ],
+   "note": null
+  },
+  {
+   "vessel": "MV Corals",
+   "date": "2026-12-22",
+   "status": "scheduled",
+   "calls": [
+    {
+     "port": "KOCHI",
+     "arr": null,
+     "dep": "14:30"
+    }
+   ],
+   "note": null
+  },
+  {
+   "vessel": "MV Lakshadweep Sea",
+   "date": "2026-12-23",
+   "status": "scheduled",
+   "calls": [
+    {
+     "port": "KOCHI",
+     "arr": null,
+     "dep": "14:30"
+    }
+   ],
+   "note": null
+  },
+  {
+   "vessel": "MV Lagoons",
+   "date": "2026-12-23",
+   "status": "scheduled",
+   "calls": [
+    {
+     "port": "KOCHI",
+     "arr": "07:00",
+     "dep": "18:00"
+    }
+   ],
+   "note": null
+  },
+  {
+   "vessel": "MV Corals",
+   "date": "2026-12-23",
+   "status": "scheduled",
+   "calls": [
+    {
+     "port": "MCY",
+     "arr": "08:00",
+     "dep": "13:00"
+    }
+   ],
+   "note": null
+  },
+  {
+   "vessel": "MV Lakshadweep Sea",
+   "date": "2026-12-24",
+   "status": "scheduled",
+   "calls": [
+    {
+     "port": "KVT",
+     "arr": "08:00",
+     "dep": "11:00"
+    },
+    {
+     "port": "AGT",
+     "arr": "14:00",
+     "dep": "16:00"
+    }
+   ],
+   "note": null
+  },
+  {
+   "vessel": "MV Lagoons",
+   "date": "2026-12-24",
+   "status": "scheduled",
+   "calls": [
+    {
+     "port": "KLP",
+     "arr": "14:00",
+     "dep": "17:00"
+    }
+   ],
+   "note": null
+  },
+  {
+   "vessel": "MV Corals",
+   "date": "2026-12-24",
+   "status": "scheduled",
+   "calls": [
+    {
+     "port": "KOCHI",
+     "arr": "07:00",
+     "dep": "14:30"
+    }
+   ],
+   "note": null
+  },
+  {
+   "vessel": "MV Lakshadweep Sea",
+   "date": "2026-12-25",
+   "status": "scheduled",
+   "calls": [
+    {
+     "port": "KOCHI",
+     "arr": "07:00",
+     "dep": null
+    }
+   ],
+   "note": null
+  },
+  {
+   "vessel": "MV Lagoons",
+   "date": "2026-12-25",
+   "status": "scheduled",
+   "calls": [
+    {
+     "port": "KOCHI",
+     "arr": "07:00",
+     "dep": null
+    }
+   ],
+   "note": null
+  },
+  {
+   "vessel": "MV Corals",
+   "date": "2026-12-25",
+   "status": "scheduled",
+   "calls": [
+    {
+     "port": "KDT",
+     "arr": "08:00",
+     "dep": "11:00"
+    },
+    {
+     "port": "AMN",
+     "arr": "14:00",
+     "dep": "17:00"
+    }
+   ],
+   "note": null
+  },
+  {
+   "vessel": "MV Lakshadweep Sea",
+   "date": "2026-12-26",
+   "status": "scheduled",
+   "calls": [
+    {
+     "port": "KOCHI",
+     "arr": null,
+     "dep": "18:00"
+    }
+   ],
+   "note": null
+  },
+  {
+   "vessel": "MV Lagoons",
+   "date": "2026-12-26",
+   "status": "scheduled",
+   "calls": [
+    {
+     "port": "KOCHI",
+     "arr": null,
+     "dep": "12:00"
+    }
+   ],
+   "note": null
+  },
+  {
+   "vessel": "MV Corals",
+   "date": "2026-12-26",
+   "status": "scheduled",
+   "calls": [
+    {
+     "port": "KOCHI",
+     "arr": null,
+     "dep": "07:00"
+    }
+   ],
+   "note": null
+  },
+  {
+   "vessel": "MV Lakshadweep Sea",
+   "date": "2026-12-27",
+   "status": "scheduled",
+   "calls": [
+    {
+     "port": "MCY",
+     "arr": "08:00",
+     "dep": "13:00"
+    }
+   ],
+   "note": null
+  },
+  {
+   "vessel": "MV Lagoons",
+   "date": "2026-12-27",
+   "status": "scheduled",
+   "calls": [
+    {
+     "port": "CHT",
+     "arr": "08:00",
+     "dep": "11:00"
+    },
+    {
+     "port": "KLT",
+     "arr": "14:00",
+     "dep": "16:00"
+    }
+   ],
+   "note": null
+  },
+  {
+   "vessel": "MV Corals",
+   "date": "2026-12-27",
+   "status": "scheduled",
+   "calls": [
+    {
+     "port": "KOCHI",
+     "arr": null,
+     "dep": "14:30"
+    }
+   ],
+   "note": null
+  },
+  {
+   "vessel": "MV Lakshadweep Sea",
+   "date": "2026-12-28",
+   "status": "scheduled",
+   "calls": [
+    {
+     "port": "KOCHI",
+     "arr": "07:00",
+     "dep": null
+    }
+   ],
+   "note": null
+  },
+  {
+   "vessel": "MV Lagoons",
+   "date": "2026-12-28",
+   "status": "scheduled",
+   "calls": [
+    {
+     "port": "BTR",
+     "arr": "07:00",
+     "dep": "08:30"
+    },
+    {
+     "port": "CHT",
+     "arr": "11:00",
+     "dep": "13:30"
+    },
+    {
+     "port": "KLT",
+     "arr": "15:30",
+     "dep": null
+    }
+   ],
+   "note": null
+  },
+  {
+   "vessel": "MV Corals",
+   "date": "2026-12-28",
+   "status": "scheduled",
+   "calls": [
+    {
+     "port": "AGT",
+     "arr": "08:00",
+     "dep": "11:00"
+    },
+    {
+     "port": "KVT",
+     "arr": "14:00",
+     "dep": "16:00"
+    }
+   ],
+   "note": null
+  },
+  {
+   "vessel": "MV Lakshadweep Sea",
+   "date": "2026-12-29",
+   "status": "scheduled",
+   "calls": [
+    {
+     "port": "KOCHI",
+     "arr": null,
+     "dep": "18:00"
+    }
+   ],
+   "note": null
+  },
+  {
+   "vessel": "MV Lagoons",
+   "date": "2026-12-29",
+   "status": "scheduled",
+   "calls": [
+    {
+     "port": "KOCHI",
+     "arr": "07:00",
+     "dep": null
+    }
+   ],
+   "note": null
+  },
+  {
+   "vessel": "MV Corals",
+   "date": "2026-12-29",
+   "status": "scheduled",
+   "calls": [
+    {
+     "port": "KOCHI",
+     "arr": "07:00",
+     "dep": null
+    }
+   ],
+   "note": null
+  },
+  {
+   "vessel": "MV Lakshadweep Sea",
+   "date": "2026-12-30",
+   "status": "scheduled",
+   "calls": [
+    {
+     "port": "KLP",
+     "arr": "08:00",
+     "dep": "11:00"
+    },
+    {
+     "port": "AND",
+     "arr": "14:00",
+     "dep": "17:00"
+    }
+   ],
+   "note": null
+  },
+  {
+   "vessel": "MV Lagoons",
+   "date": "2026-12-30",
+   "status": "scheduled",
+   "calls": [
+    {
+     "port": "KOCHI",
+     "arr": null,
+     "dep": "14:30"
+    }
+   ],
+   "note": null
+  },
+  {
+   "vessel": "MV Corals",
+   "date": "2026-12-30",
+   "status": "scheduled",
+   "calls": [
+    {
+     "port": "KOCHI",
+     "arr": null,
+     "dep": "14:30"
+    }
+   ],
+   "note": null
+  },
+  {
+   "vessel": "MV Lakshadweep Sea",
+   "date": "2026-12-31",
+   "status": "scheduled",
+   "calls": [
+    {
+     "port": "KOCHI",
+     "arr": "07:00",
+     "dep": null
+    }
+   ],
+   "note": null
+  },
+  {
+   "vessel": "MV Lagoons",
+   "date": "2026-12-31",
+   "status": "scheduled",
+   "calls": [
+    {
+     "port": "AMN",
+     "arr": "?",
+     "dep": "?"
+    }
+   ],
+   "note": null
+  },
+  {
+   "vessel": "MV Corals",
+   "date": "2026-12-31",
+   "status": "scheduled",
+   "calls": [
+    {
+     "port": "KVT",
+     "arr": "08:00",
+     "dep": "11:00"
+    },
+    {
+     "port": "AGT",
+     "arr": "14:00",
+     "dep": "17:00"
+    }
+   ],
+   "note": null
+  },
+  {
+   "vessel": "MV Lakshadweep Sea",
+   "date": "2027-01-01",
+   "status": "no_service",
+   "calls": [],
+   "note": null
+  },
+  {
+   "vessel": "MV Lagoons",
+   "date": "2027-01-01",
+   "status": "scheduled",
+   "calls": [
+    {
+     "port": "KOCHI",
+     "arr": "07:00",
+     "dep": null
+    }
+   ],
+   "note": null
+  },
+  {
+   "vessel": "MV Corals",
+   "date": "2027-01-01",
+   "status": "scheduled",
+   "calls": [
+    {
+     "port": "KOCHI",
+     "arr": "07:00",
+     "dep": null
+    }
+   ],
+   "note": null
+  }
+ ],
+ "changes": [],
+ "bookings": [],
+ "movements": []
+}

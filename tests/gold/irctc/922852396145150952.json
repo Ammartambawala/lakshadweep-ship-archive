@@ -1,0 +1,21 @@
+{
+ "kind": "revision",
+ "summary": "Additional Blue Marlin KVT-AND-KVT sailing on 22 Dec cancelled.",
+ "coverage_from": null,
+ "coverage_to": null,
+ "vessels_covered": [],
+ "vessel_days": [],
+ "changes": [
+  {
+   "vessel": "HSC Blue Marlin",
+   "date": "2026-12-22",
+   "route": "KVT-AND-KVT",
+   "action": "cancelled",
+   "new_date": null,
+   "new_calls": [],
+   "reason": "technical issues"
+  }
+ ],
+ "bookings": [],
+ "movements": []
+}
