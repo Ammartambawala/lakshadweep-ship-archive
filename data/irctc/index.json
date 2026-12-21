@@ -1,0 +1,202 @@
+{
+  "812987040321473265": {
+    "dir": "2026-02/812987040321473265",
+    "documents": [
+      {
+        "bytes": 3178892,
+        "content_type": "application/pdf",
+        "fetched_at": "2026-12-21T14:31:50Z",
+        "file": "c9f530b2-de8e-4aa6-a512-2a42b16927ff.pdf",
+        "sha256": "afc111895826202753c627bd62a0b90d6b159b184265b6aee52f1aa214a2bcf4",
+        "url": "https://lakshdweep-cdn.ipsator.com/c9f530b2-de8e-4aa6-a512-2a42b16927ff.pdf"
+      }
+    ],
+    "first_seen_at": "2026-12-21T14:31:43Z",
+    "id": "812987040321473265",
+    "last_changed_at": "2026-12-21T14:31:43Z",
+    "last_hash": "bab856f43354e30c4d9041e7c9cbddd1c59c71d9221bb0293c879bd5628be306",
+    "title": "Revision fare - All Waether Passenger Ship 2025",
+    "type": "CIRCULARS",
+    "versions": 1
+  },
+  "821350673979129145": {
+    "dir": "2026-03/821350673979129145",
+    "documents": [
+      {
+        "bytes": 714636,
+        "content_type": "application/pdf",
+        "fetched_at": "2026-12-21T14:31:48Z",
+        "file": "7f85cc3b-2776-4af5-9e6b-0f3abb433fac.pdf",
+        "sha256": "121592f724468237f9d159bc43aaa7cf06e2606ef770f69d797041dbfa9716e5",
+        "url": "https://lakshdweep-cdn.ipsator.com/7f85cc3b-2776-4af5-9e6b-0f3abb433fac.pdf"
+      }
+    ],
+    "first_seen_at": "2026-12-21T14:31:43Z",
+    "id": "821350673979129145",
+    "last_changed_at": "2026-12-21T14:31:43Z",
+    "last_hash": "f3cb9d8a6ff857fb9d32694c90ffeb2cf5bd756df22563789e37d96c3aec27a0",
+    "title": "Notice regarding EQ(Emergency quota tickets)",
+    "type": "CIRCULARS",
+    "versions": 1
+  },
+  "909346441822959334": {
+    "dir": "2026-11/909346441822959334",
+    "documents": [
+      {
+        "bytes": 1286128,
+        "content_type": "application/pdf",
+        "fetched_at": "2026-12-21T14:31:48Z",
+        "file": "22f5bce6-549e-4e5e-ac83-77e39c110473.pdf",
+        "sha256": "53d6082cf02e52b7827833ce9a0d1fcdc80a8b4c56a8f430969f56731a03f5b8",
+        "url": "https://lakshdweep-cdn.ipsator.com/22f5bce6-549e-4e5e-ac83-77e39c110473.pdf"
+      }
+    ],
+    "first_seen_at": "2026-12-21T14:31:43Z",
+    "id": "909346441822959334",
+    "last_changed_at": "2026-12-21T14:31:43Z",
+    "last_hash": "501fdbea203453147b2fa83258fb96cefc4e4ae0aeaa093d13ff5bfb92c5b771",
+    "title": "HSC FARE TABLE",
+    "type": "CIRCULARS",
+    "versions": 1
+  },
+  "912223282582193110": {
+    "dir": "2026-11/912223282582193110",
+    "documents": [
+      {
+        "bytes": 603687,
+        "content_type": "application/pdf",
+        "fetched_at": "2026-12-21T14:31:46Z",
+        "file": "534f19d5-41a2-409e-98a2-c22f1accc8ff.pdf",
+        "sha256": "ba223a07eacb8df937a008b78274a34f163b487b49f9ee20bbfcce6e40b1b9a7",
+        "url": "https://lakshdweep-cdn.ipsator.com/534f19d5-41a2-409e-98a2-c22f1accc8ff.pdf"
+      }
+    ],
+    "first_seen_at": "2026-12-21T14:31:43Z",
+    "id": "912223282582193110",
+    "last_changed_at": "2026-12-21T14:31:43Z",
+    "last_hash": "4bda8dd22f924ad39e782d8b0a9e8f3509bc433c7b94c022a89204a933069649",
+    "title": "Fright charge",
+    "type": "CIRCULARS",
+    "versions": 1
+  },
+  "913433131411699799": {
+    "dir": "2026-11/913433131411699799",
+    "documents": [
+      {
+        "bytes": 745000,
+        "content_type": "application/pdf",
+        "fetched_at": "2026-12-21T14:31:46Z",
+        "file": "e5258eec-8224-43ac-8859-51e2891801e3.pdf",
+        "sha256": "101b13edfb60601abee967477ead306efa5b6cfffa884d3b18abf27333097732",
+        "url": "https://lakshdweep-cdn.ipsator.com/e5258eec-8224-43ac-8859-51e2891801e3.pdf"
+      }
+    ],
+    "first_seen_at": "2026-12-21T14:31:43Z",
+    "id": "913433131411699799",
+    "last_changed_at": "2026-12-21T14:31:43Z",
+    "last_hash": "0d2041a06330e578813b5cacd1504398bfe7d8dbd02828c237880909923ecc40",
+    "title": "SHIP SCHEDULE DECEMBER 2026",
+    "type": "ALERTS",
+    "versions": 1
+  },
+  "922382970208651992": {
+    "dir": "2026-12/922382970208651992",
+    "first_seen_at": "2026-12-21T14:31:43Z",
+    "id": "922382970208651992",
+    "last_changed_at": "2026-12-21T14:31:43Z",
+    "last_hash": "6284ba4277f71e5db5e1acd525a13d74404e8194f4c37a2227c70854ebadf364",
+    "title": "HSC SCHEDULE ON 21.12.2026 AS FOLLOWS",
+    "type": "ALERTS",
+    "versions": 1
+  },
+  "922389797927389946": {
+    "dir": "2026-12/922389797927389946",
+    "first_seen_at": "2026-12-21T14:31:43Z",
+    "id": "922389797927389946",
+    "last_changed_at": "2026-12-21T14:31:43Z",
+    "last_hash": "8c702ad531816eb95ab2c39a7911e0a540b2854cd789e5c633bf01624b6e0063",
+    "title": "TICKET BOOKING TIME OF HSC’s on 21.12.2026",
+    "type": "ALERTS",
+    "versions": 1
+  },
+  "922810753787365114": {
+    "dir": "2026-12/922810753787365114",
+    "documents": [
+      {
+        "bytes": 714220,
+        "content_type": "application/pdf",
+        "fetched_at": "2026-12-21T14:31:46Z",
+        "file": "49d4ce56-762f-48c5-a1bf-6e123eb3f57c.pdf",
+        "sha256": "5ce2b54ede5d265601d356ef5a79bc769790af418bbd910ed1724c2edeeb3b1b",
+        "url": "https://lakshdweep-cdn.ipsator.com/49d4ce56-762f-48c5-a1bf-6e123eb3f57c.pdf"
+      }
+    ],
+    "first_seen_at": "2026-12-21T14:31:43Z",
+    "id": "922810753787365114",
+    "last_changed_at": "2026-12-21T14:31:43Z",
+    "last_hash": "d66882553360f6dc5d98ba1127bcdcb9294f74d02a50dcad5149950ac0366c05",
+    "title": "HSC Schedule from 22 DEC to 31 DEC 2026",
+    "type": "ALERTS",
+    "versions": 1
+  },
+  "922817614381057273": {
+    "dir": "2026-12/922817614381057273",
+    "documents": [
+      {
+        "bytes": 730400,
+        "content_type": "application/pdf",
+        "fetched_at": "2026-12-21T14:31:45Z",
+        "file": "4a90bcba-ad4b-47de-abdf-5162e86d7a87.pdf",
+        "sha256": "35c3ab272612a1ff7a2b512dcaf90ed8ba67525396ceb1de1e16446bce07bf0e",
+        "url": "https://lakshdweep-cdn.ipsator.com/4a90bcba-ad4b-47de-abdf-5162e86d7a87.pdf"
+      }
+    ],
+    "first_seen_at": "2026-12-21T14:31:43Z",
+    "id": "922817614381057273",
+    "last_changed_at": "2026-12-21T14:31:43Z",
+    "last_hash": "35d9ccb2d966abf182e4e5e7fc41362187134f3f15b2517f3b05564353aa7378",
+    "title": "Ship Schedule from 21st DEC to 31st DEC 2026",
+    "type": "ALERTS",
+    "versions": 1
+  },
+  "922824749100925692": {
+    "dir": "2026-12/922824749100925692",
+    "first_seen_at": "2026-12-21T14:31:43Z",
+    "id": "922824749100925692",
+    "last_changed_at": "2026-12-21T14:31:43Z",
+    "last_hash": "379de7394c6c7d45f84b29ddb0587881b92e1b86f622f399d408ce0f2cf8f30b",
+    "title": "Ticket booking information",
+    "type": "ALERTS",
+    "versions": 1
+  },
+  "922826888846082999": {
+    "dir": "2026-12/922826888846082999",
+    "first_seen_at": "2026-12-21T14:31:43Z",
+    "id": "922826888846082999",
+    "last_changed_at": "2026-12-21T14:31:43Z",
+    "last_hash": "c2b752ac11d910ec4fc11d3dce616e4fc64e33d50bf119e96049c996e9c20383",
+    "title": "Ticket booking for HSC VALIYA PANI and PARALI  on 22.12.2026",
+    "type": "ALERTS",
+    "versions": 1
+  },
+  "922835606467872206": {
+    "dir": "2026-12/922835606467872206",
+    "first_seen_at": "2026-12-21T14:31:43Z",
+    "id": "922835606467872206",
+    "last_changed_at": "2026-12-21T14:31:43Z",
+    "last_hash": "824802ef8bc14a7f51a8fc6d787d09ae52049f0e7f5bfa392167d8b06642c7a8",
+    "title": "TICKET BOOKING TIME OF HSC’s on 22.12.2026",
+    "type": "ALERTS",
+    "versions": 1
+  },
+  "922852396145150952": {
+    "dir": "2026-12/922852396145150952",
+    "first_seen_at": "2026-12-21T14:31:43Z",
+    "id": "922852396145150952",
+    "last_changed_at": "2026-12-21T14:31:43Z",
+    "last_hash": "bb724f195f5fa1883367b40812ade27d88bb838bc7037d4d54b6f94bae4112bb",
+    "title": "Information",
+    "type": "ALERTS",
+    "versions": 1
+  }
+}
