@@ -227,7 +227,48 @@
     "id": "922920600523604690",
     "last_changed_at": "2026-12-21T18:40:52Z",
     "last_hash": "2e46721dfbc746abd10456dda7d6c89c426f05f23c4fc4ec327b41007cf39a2d",
+    "removed_at": "2026-12-21T22:29:55Z",
     "title": "ancellation and Revision of HSC Schedules",
+    "type": "ALERTS",
+    "versions": 1
+  },
+  "922922541702023640": {
+    "dir": "2026-12/922922541702023640",
+    "documents": [
+      {
+        "bytes": 730949,
+        "content_type": "application/pdf",
+        "fetched_at": "2026-12-21T22:29:56Z",
+        "file": "8a056d02-ebec-4bee-9d65-60ff7ae3d0c7.pdf",
+        "sha256": "5a27cf2848f16120248e23f10661b141b5b52e7ab720da12ed6d983c5aebb883",
+        "url": "https://lakshdweep-cdn.ipsator.com/8a056d02-ebec-4bee-9d65-60ff7ae3d0c7.pdf"
+      }
+    ],
+    "first_seen_at": "2026-12-21T22:29:55Z",
+    "id": "922922541702023640",
+    "last_changed_at": "2026-12-21T22:29:55Z",
+    "last_hash": "b8d0c8f79bc398fe4a87ed9f0f5b6b54c1e7256c6387cdd267ac14ee3541cbdc",
+    "title": "Revised Ship Schedule from DEC 22 to 31 DEC 2026",
+    "type": "ALERTS",
+    "versions": 1
+  },
+  "922922991746648060": {
+    "dir": "2026-12/922922991746648060",
+    "first_seen_at": "2026-12-21T22:29:55Z",
+    "id": "922922991746648060",
+    "last_changed_at": "2026-12-21T22:29:55Z",
+    "last_hash": "d856d15fc8816c356756819def228c0f00462503dfd3f181ee309c0ce159615f",
+    "title": "Cancellation of Published HSC Schedule",
+    "type": "ALERTS",
+    "versions": 1
+  },
+  "922940486402539771": {
+    "dir": "2026-12/922940486402539771",
+    "first_seen_at": "2026-12-21T22:29:55Z",
+    "id": "922940486402539771",
+    "last_changed_at": "2026-12-21T22:29:55Z",
+    "last_hash": "8299468887a900cfb57c07962a37572ab29df11aa484ee23238628d382c25118",
+    "title": "Ticket booking information",
     "type": "ALERTS",
     "versions": 1
   }
