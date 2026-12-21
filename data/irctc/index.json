@@ -208,5 +208,15 @@
     "title": "Postponement of Sailing Schedule of HSC Valiyapani from Kochi",
     "type": "ALERTS",
     "versions": 1
+  },
+  "922898710262285039": {
+    "dir": "2026-12/922898710262285039",
+    "first_seen_at": "2026-12-21T17:28:05Z",
+    "id": "922898710262285039",
+    "last_changed_at": "2026-12-21T17:28:05Z",
+    "last_hash": "f1fbf0c32c7637e08b64d91625a51f60898cdfe4655efd1f034d403f1d85b7df",
+    "title": "Additional Schedule HSC BLUE MARLIN ON 22.12.2026",
+    "type": "ALERTS",
+    "versions": 1
   }
 }
