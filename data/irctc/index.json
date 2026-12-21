@@ -105,6 +105,7 @@
     "id": "922382970208651992",
     "last_changed_at": "2026-12-21T14:31:43Z",
     "last_hash": "6284ba4277f71e5db5e1acd525a13d74404e8194f4c37a2227c70854ebadf364",
+    "removed_at": "2026-12-21T18:40:52Z",
     "title": "HSC SCHEDULE ON 21.12.2026 AS FOLLOWS",
     "type": "ALERTS",
     "versions": 1
@@ -115,6 +116,7 @@
     "id": "922389797927389946",
     "last_changed_at": "2026-12-21T14:31:43Z",
     "last_hash": "8c702ad531816eb95ab2c39a7911e0a540b2854cd789e5c633bf01624b6e0063",
+    "removed_at": "2026-12-21T18:40:52Z",
     "title": "TICKET BOOKING TIME OF HSC’s on 21.12.2026",
     "type": "ALERTS",
     "versions": 1
@@ -216,6 +218,16 @@
     "last_changed_at": "2026-12-21T17:28:05Z",
     "last_hash": "f1fbf0c32c7637e08b64d91625a51f60898cdfe4655efd1f034d403f1d85b7df",
     "title": "Additional Schedule HSC BLUE MARLIN ON 22.12.2026",
+    "type": "ALERTS",
+    "versions": 1
+  },
+  "922920600523604690": {
+    "dir": "2026-12/922920600523604690",
+    "first_seen_at": "2026-12-21T18:40:52Z",
+    "id": "922920600523604690",
+    "last_changed_at": "2026-12-21T18:40:52Z",
+    "last_hash": "2e46721dfbc746abd10456dda7d6c89c426f05f23c4fc4ec327b41007cf39a2d",
+    "title": "ancellation and Revision of HSC Schedules",
     "type": "ALERTS",
     "versions": 1
   }
