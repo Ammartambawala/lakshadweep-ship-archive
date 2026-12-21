@@ -1,0 +1,137 @@
+{
+ "kind": "daily_programme",
+ "summary": "HSC routes on 21 Dec.",
+ "coverage_from": null,
+ "coverage_to": null,
+ "vessels_covered": [],
+ "vessel_days": [
+  {
+   "vessel": "HSC Valiyapani",
+   "date": "2026-12-21",
+   "status": "scheduled",
+   "calls": [
+    {
+     "port": "KLP",
+     "arr": null,
+     "dep": null
+    },
+    {
+     "port": "KOCHI",
+     "arr": null,
+     "dep": null
+    }
+   ],
+   "note": null
+  },
+  {
+   "vessel": "HSC Cheriyapani",
+   "date": "2026-12-21",
+   "status": "scheduled",
+   "calls": [
+    {
+     "port": "KVT",
+     "arr": null,
+     "dep": null
+    },
+    {
+     "port": "AGT",
+     "arr": null,
+     "dep": null
+    },
+    {
+     "port": "AMN",
+     "arr": null,
+     "dep": null
+    },
+    {
+     "port": "AGT",
+     "arr": null,
+     "dep": null
+    },
+    {
+     "port": "KVT",
+     "arr": null,
+     "dep": null
+    }
+   ],
+   "note": null
+  },
+  {
+   "vessel": "HSC Skip Jack",
+   "date": "2026-12-21",
+   "status": "scheduled",
+   "calls": [
+    {
+     "port": "KVT",
+     "arr": null,
+     "dep": null
+    },
+    {
+     "port": "AND",
+     "arr": null,
+     "dep": null
+    },
+    {
+     "port": "KVT",
+     "arr": null,
+     "dep": null
+    }
+   ],
+   "note": null
+  },
+  {
+   "vessel": "HSC Blue Marlin",
+   "date": "2026-12-21",
+   "status": "scheduled",
+   "calls": [
+    {
+     "port": "KVT",
+     "arr": null,
+     "dep": null
+    },
+    {
+     "port": "AMN",
+     "arr": null,
+     "dep": null
+    },
+    {
+     "port": "BTR",
+     "arr": null,
+     "dep": null
+    },
+    {
+     "port": "KVT",
+     "arr": null,
+     "dep": null
+    }
+   ],
+   "note": null
+  },
+  {
+   "vessel": "HSC Black Marlin",
+   "date": "2026-12-21",
+   "status": "scheduled",
+   "calls": [
+    {
+     "port": "AND",
+     "arr": null,
+     "dep": null
+    },
+    {
+     "port": "KLP",
+     "arr": null,
+     "dep": null
+    },
+    {
+     "port": "KVT",
+     "arr": null,
+     "dep": null
+    }
+   ],
+   "note": null
+  }
+ ],
+ "changes": [],
+ "bookings": [],
+ "movements": []
+}

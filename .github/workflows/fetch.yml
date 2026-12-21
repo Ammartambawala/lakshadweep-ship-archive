@@ -1,5 +1,9 @@
 name: Fetch alerts
 
+# Every 30 minutes: fetch new raw data and commit it. Extraction is done once a
+# day by a scheduled Claude task, which pushes data/extracted/ and triggers
+# build-db.yml.
+
 on:
   schedule:
     # Every 30 minutes. GitHub may start scheduled runs a few minutes late.

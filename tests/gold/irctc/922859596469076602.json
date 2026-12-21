@@ -1,0 +1,21 @@
+{
+ "kind": "revision",
+ "summary": "HSC Valiyapani sailing from Kochi on 22 Dec postponed to 23 Dec.",
+ "coverage_from": null,
+ "coverage_to": null,
+ "vessels_covered": [],
+ "vessel_days": [],
+ "changes": [
+  {
+   "vessel": "HSC Valiyapani",
+   "date": "2026-12-22",
+   "route": null,
+   "action": "postponed",
+   "new_date": "2026-12-23",
+   "new_calls": [],
+   "reason": "operational difficulties"
+  }
+ ],
+ "bookings": [],
+ "movements": []
+}
