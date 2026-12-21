@@ -198,5 +198,15 @@
     "title": "Information",
     "type": "ALERTS",
     "versions": 1
+  },
+  "922859596469076602": {
+    "dir": "2026-12/922859596469076602",
+    "first_seen_at": "2026-12-21T14:40:54Z",
+    "id": "922859596469076602",
+    "last_changed_at": "2026-12-21T14:40:54Z",
+    "last_hash": "492991df9e2665eb5222bceb7fa7f363ce6b88f980414cac69dae3128f42eba3",
+    "title": "Postponement of Sailing Schedule of HSC Valiyapani from Kochi",
+    "type": "ALERTS",
+    "versions": 1
   }
 }
