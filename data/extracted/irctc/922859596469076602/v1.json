@@ -1,0 +1,51 @@
+{
+  "extracted_at": "2026-12-21T15:47:34Z",
+  "model": "claude-opus-5-5",
+  "problems": [],
+  "prompt_version": "2026-12-21.1",
+  "published_at": "2026-12-21T20:04:33",
+  "raw_output": {
+    "bookings": [],
+    "changes": [
+      {
+        "action": "postponed",
+        "date": "2026-12-22",
+        "new_calls": [],
+        "new_date": "2026-12-23",
+        "reason": "operational difficulties",
+        "route": null,
+        "vessel": "HSC Valiyapani"
+      }
+    ],
+    "coverage_from": null,
+    "coverage_to": null,
+    "kind": "revision",
+    "movements": [],
+    "summary": "HSC Valiyapani sailing from Kochi on 22 Dec postponed to 23 Dec.",
+    "vessel_days": [],
+    "vessels_covered": []
+  },
+  "result": {
+    "bookings": [],
+    "changes": [
+      {
+        "action": "postponed",
+        "date": "2026-12-22",
+        "new_calls": [],
+        "new_date": "2026-12-23",
+        "reason": "operational difficulties",
+        "route": null,
+        "vessel": "VALIYAPANI"
+      }
+    ],
+    "coverage_from": null,
+    "coverage_to": null,
+    "kind": "revision",
+    "movements": [],
+    "summary": "HSC Valiyapani sailing from Kochi on 22 Dec postponed to 23 Dec.",
+    "vessel_days": [],
+    "vessels_covered": []
+  },
+  "source_ref": "irctc:922859596469076602:v1",
+  "status": "ok"
+}

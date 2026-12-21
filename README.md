@@ -32,7 +32,7 @@ The GitHub Actions workflow in `.github/workflows/fetch.yml` runs this every 30 
 
 ## The schedule database
 
-Download the latest `lakshadweep.sqlite` from the [database release](../../releases/tag/database). It is rebuilt after every run that finds something new. Open it with any SQLite tool, for example [DB Browser for SQLite](https://sqlitebrowser.org/) or `sqlite3`.
+Download the latest `lakshadweep.sqlite` from the [database release](../../releases/tag/database). It is rebuilt once a day, after the daily extraction. Open it with any SQLite tool, for example [DB Browser for SQLite](https://sqlitebrowser.org/) or `sqlite3`.
 
 The main table is `od_connection`: one row per origin, destination, date and vessel.
 
@@ -60,7 +60,11 @@ Other tables: `trip` and `trip_call` (each voyage with all its stops), `vessel_d
 
 ### How it is built
 
-1. **Extract** (`python -m extractor.extract`). Each new alert version and each relevant Telegram post is sent to Claude once, with a fixed JSON schema. Text alerts and Telegram posts go to Claude Haiku 5.5 (Telegram posts in batches of 25, after a keyword filter drops cargo, helicopter and other posts). Schedule PDFs go to Claude Sonnet 5.5 as the PDF itself plus its `pdftotext -layout` text. The output is checked in code (known ports and vessels, valid times and dates, dates inside the schedule's range); if names or values cannot be read, the item is retried once with a stronger model, and whatever is still wrong is kept for review. Results are committed under `data/extracted/`, so nothing is paid for twice. Each run stops after spending $1 (`EXTRACT_MAX_COST`).
+1. **Extract, once a day.** A scheduled Claude task (run under the owner's Claude plan, so there is no API key and no per-call bill) does the reading:
+   - `python -m extractor.work prepare` writes `work/` with every alert version not yet extracted and up to 250 relevant Telegram posts, newest first, in batches of 25. A keyword filter first drops cargo, helicopter and other posts. Schedule PDFs come with their `pdftotext -layout` text.
+   - Claude follows `work/INSTRUCTIONS.md` (the rules in `extractor/prompts.py` plus a fixed JSON schema) and writes one answer per task to `work/out/`.
+   - `python -m extractor.work ingest` checks every answer in code (known ports and vessels, valid times and dates, dates inside the schedule's range), drops records that cannot be read, keeps the problems for review, and saves the results under `data/extracted/`.
+   - The task commits `data/extracted/` and pushes. That triggers the **Build database** workflow, which runs step 2 and uploads the database.
 2. **Consolidate** (`python -m extractor.build_db`). Plain code, no LLM, rebuilt from scratch each time:
    - Each statement about a vessel on a date is applied in publication order, and the newest wins. A schedule that lists ports without times keeps the times already known.
    - A new full schedule replaces what it covers: a sailing of the same kind of vessel (ship or HSC) inside its date range that it no longer lists becomes `dropped`.
@@ -71,11 +75,11 @@ Other tables: `trip` and `trip_call` (each voyage with all its stops), `vessel_d
 
 ### Checking accuracy
 
-`tests/gold/irctc/` holds hand-checked answers for 13 of the first 14 announcements (the 3-page November ship schedule is not done yet). `python -m extractor.eval` runs models against them and writes a score table to `eval/report.md`; the **Extraction eval** workflow does the same on GitHub using the repository secret. `python -m pytest tests` checks the consolidation rules on the same answers without calling the API.
+`tests/gold/irctc/` holds hand-checked answers for 13 of the first 14 announcements (the 3-page November ship schedule is not done yet). `python -m extractor.eval` scores the saved extractions against them and writes `eval/report.md`. `python -m pytest tests` checks the consolidation rules on the same answers.
 
-### Setup
+### Changing to the API later
 
-Add an Anthropic API key as the repository secret `ANTHROPIC_API_KEY` (Settings, then Secrets and variables, then Actions). Until it exists the extract step is skipped and fetching carries on as before.
+If the database needs to be fresher than daily, the same prompt and schema can be sent to the Anthropic API from the 30-minute workflow. That needs an API key as a repository secret and costs roughly $2 a month at the current volume (see the design doc).
 
 ## Credits
 

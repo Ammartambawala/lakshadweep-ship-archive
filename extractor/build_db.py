@@ -45,7 +45,7 @@ EXTRACTED = DATA / "extracted"
 SAILING = ("scheduled", "additional")
 NO_CALLS = ("standby", "lay_up", "no_service")
 LAYOVER_HOURS = 8
-MATCH_WINDOW_HOURS = 18
+MATCH_WINDOW_HOURS = {"ship": 18, "hsc": 4}  # how far a report may be from the planned time
 
 
 # --- Loading ----------------------------------------------------------------------
@@ -426,24 +426,38 @@ def match_movements(obs: list[Obs], trips: list[dict]) -> list[dict]:
         for i, c in enumerate(t["calls"]):
             calls_by_vp[(t["vessel"], c.port)].append((t, i, c))
     rows = []
-    window = timedelta(hours=MATCH_WINDOW_HOURS)
+    slot = {"departed": "dep", "boarding": "dep", "arrived": "arr", "berthed": "arr", "eta": "arr"}
     for o in obs:
         for m in o.result.get("movements", []):
             at = datetime.fromisoformat(m["at"])
+            ev = m["event"]
+            # A report of something that has already happened cannot be later than the post itself
+            # ("DEPT KVT 0740" posted at 06:46 is a typo); keep it, but do not use it.
+            usable = ev == "eta" or not o.published_at or at <= datetime.fromisoformat(o.published_at) + timedelta(minutes=15)
             best = None
-            for t, i, c in calls_by_vp.get((m["vessel"], m["port"]), []):
-                planned = (c.dep or c.arr) if m["event"] in ("departed", "boarding") else (c.arr or c.dep)
-                if planned is None:
-                    continue
-                d = abs(at - planned)
-                if d <= window and (best is None or d < best[0]):
+            window = timedelta(hours=MATCH_WINDOW_HOURS.get(vessel_type(m["vessel"]), 18))
+            for t, i, c in calls_by_vp.get((m["vessel"], m["port"]), []) if usable else []:
+                if i == 0 and slot[ev] == "arr" and c.arr is None:
+                    continue  # nobody reports arriving at the port a trip starts from
+                planned = (c.dep or c.arr) if slot[ev] == "dep" else (c.arr or c.dep)
+                if planned is not None:
+                    d = abs(at - planned)
+                elif c.date() == at.date().isoformat():
+                    # No printed time (e.g. a daily programme): same date, and the first call at
+                    # this port after the last call the vessel is known to have left.
+                    acts = t.get("actuals", {})
+                    progress = max((k for k, a in acts.items() if "dep" in a), default=-1)
+                    ok = i > progress and (slot[ev] == "dep" or i > 0)
+                    d = timedelta(hours=3, minutes=i) if ok else None
+                else:
+                    d = None
+                if d is not None and d <= max(window, timedelta(hours=4)) and (best is None or d < best[0]):
                     best = (d, t, i, c)
             row = {**m, "published_at": o.published_at, "source_ref": o.ref, "trip_id": None, "call_seq": None}
             if best:
                 _d, t, i, c = best
                 row["trip_id"], row["call_seq"] = t["trip_id"], i
                 act = t.setdefault("actuals", defaultdict(dict))[i]
-                ev = m["event"]
                 if ev == "departed" and "dep" not in act:
                     act["dep"] = at
                 elif ev in ("arrived", "berthed") and ("arr" not in act or ev == "arrived" and act.get("arr_from") == "berthed"):
@@ -603,10 +617,11 @@ def build(out: Path) -> dict:
                 if d.port == o.port:
                     continue
                 dur = _mins(o.dep, d.arr)
+                rank = (dur is None, dur or 0, j - i)  # quickest, else fewest stops
                 prev = pairs.get((o.port, d.port))
-                if prev is None or (dur is not None and (prev[2] is None or dur < prev[2])):
-                    pairs[(o.port, d.port)] = (i, j, dur)
-        for (op, dp), (i, j, dur) in pairs.items():
+                if prev is None or rank < prev[3]:
+                    pairs[(o.port, d.port)] = (i, j, dur, rank)
+        for (op, dp), (i, j, dur, _rank) in pairs.items():
             o, d = calls[i], calls[j]
             ai, aj = actuals.get(i, {}), actuals.get(j, {})
             db.execute(

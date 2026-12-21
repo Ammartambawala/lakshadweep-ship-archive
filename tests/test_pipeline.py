@@ -23,7 +23,7 @@ TELEGRAM = [
      "result": empty(movements=[
          {"vessel": "LAKSHADWEEP_SEA", "port": "KLT", "event": "departed", "at": "2026-12-21T16:00"},
          {"vessel": "LAKSHADWEEP_SEA", "port": "KOCHI", "event": "eta", "at": "2026-12-22T07:00"}])},
-    {"post_id": 106362, "published_at": "2026-12-22T12:36:28",
+    {"post_id": 106362, "published_at": "2026-12-22T13:30:00",
      "result": empty(movements=[
          {"vessel": "CHERIYAPANI", "port": "KDT", "event": "departed", "at": "2026-12-22T12:41"},
          {"vessel": "CHERIYAPANI", "port": "AGT", "event": "arrived", "at": "2026-12-22T13:20"}])},
@@ -99,3 +99,8 @@ def test_movements_fill_actual_times(db):
 
 def test_nothing_needs_review(db):
     assert db.execute("SELECT * FROM needs_review").fetchall() == []
+
+
+def test_report_later_than_its_post_is_ignored(db):
+    # Post 106378 is dated 21 Dec 16:51; a departure it claims at 16:00 is usable, one claimed later would not be.
+    assert one(db, "SELECT count(*) FROM movement WHERE trip_id IS NULL")[0] == 0

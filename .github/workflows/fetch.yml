@@ -1,7 +1,8 @@
 name: Fetch alerts
 
-# Every run: fetch new raw data, extract it with Claude, commit both, then
-# rebuild the SQLite database and publish it as a release asset.
+# Every 30 minutes: fetch new raw data and commit it. Extraction is done once a
+# day by a scheduled Claude task, which pushes data/extracted/ and triggers
+# build-db.yml.
 
 on:
   schedule:
@@ -19,7 +20,7 @@ concurrency:
 jobs:
   fetch:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
 
@@ -30,9 +31,6 @@ jobs:
 
       - run: pip install -r requirements.txt
 
-      - name: Install pdftotext
-        run: command -v pdftotext || (sudo apt-get update -q && sudo apt-get install -y -q poppler-utils)
-
       - name: Fetch new alerts and posts
         id: fetch
         run: |
@@ -40,19 +38,7 @@ jobs:
           python -m fetcher.run | tee summary.txt
         continue-on-error: true
 
-      # Skipped (exit 0) until the ANTHROPIC_API_KEY secret is added.
-      - name: Extract new items with Claude
-        id: extract
-        env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-          EXTRACT_MAX_COST: "1.0"
-        run: |
-          set -o pipefail
-          python -m extractor.extract | tee extract.txt
-        continue-on-error: true
-
       - name: Commit new data
-        id: commit
         run: |
           git config user.name "archive-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -61,29 +47,17 @@ jobs:
             echo "No new data."
           else
             msg="data: $(tail -n 1 summary.txt | cut -c1-200)"
-            git commit -q -m "$msg" -m "$(tail -n 1 extract.txt 2>/dev/null | cut -c1-300)"
-            echo "changed=true" >> "$GITHUB_OUTPUT"
+            git commit -q -m "$msg"
             for i in 1 2 3; do
               git pull -q --rebase origin "${GITHUB_REF_NAME}" && git push -q origin "HEAD:${GITHUB_REF_NAME}" && break
               sleep 5
             done
           fi
 
-      - name: Build and publish the database
-        if: steps.commit.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
-        env:
-          GH_TOKEN: ${{ github.token }}
+      # Fail the run (GitHub then emails the repo owner) if any source failed,
+      # after saving whatever the other sources did fetch.
+      - name: Report fetch failure
+        if: steps.fetch.outcome == 'failure'
         run: |
-          python -m extractor.build_db --out lakshadweep.sqlite
-          gh release view database >/dev/null 2>&1 || gh release create database --title "Schedule database" \
-            --notes "lakshadweep.sqlite is rebuilt from the archive after every run that finds new data. See the README for the tables."
-          gh release upload database lakshadweep.sqlite --clobber
-
-      # Fail the run (GitHub then emails the repo owner) if any step failed,
-      # after saving whatever the other steps did manage.
-      - name: Report failures
-        if: steps.fetch.outcome == 'failure' || steps.extract.outcome == 'failure'
-        run: |
-          [ "${{ steps.fetch.outcome }}" = failure ] && echo "::error::A source failed to fetch. See the 'Fetch new alerts and posts' step."
-          [ "${{ steps.extract.outcome }}" = failure ] && echo "::error::Some items failed to extract; they are retried next run. See the 'Extract' step."
+          echo "::error::A source failed to fetch. See the 'Fetch new alerts and posts' step."
           exit 1

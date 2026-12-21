@@ -1,0 +1,3005 @@
+{
+  "extracted_at": "2026-12-21T15:47:34Z",
+  "model": "claude-opus-5-5",
+  "problems": [],
+  "prompt_version": "2026-12-21.1",
+  "published_at": "2026-11-25T19:47:09",
+  "raw_output": {
+    "bookings": [],
+    "changes": [],
+    "coverage_from": "2026-11-25",
+    "coverage_to": "2027-01-01",
+    "kind": "full_schedule",
+    "movements": [],
+    "summary": "Ship schedule of MV Arabian Sea, MV Lakshadweep Sea and MV Corals, 25 Nov 2026 to 1 Jan 2027.",
+    "vessel_days": [
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "14:30",
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-11-25",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Arabian Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": "07:00",
+            "dep": null,
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-11-25",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Lakshadweep Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "18:00",
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-11-25",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Corals"
+      },
+      {
+        "calls": [
+          {
+            "arr": "08:00",
+            "dep": "11:00",
+            "port": "KVT"
+          },
+          {
+            "arr": "14:00",
+            "dep": "16:00",
+            "port": "AGT"
+          }
+        ],
+        "date": "2026-11-26",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Arabian Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "14:30",
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-11-26",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Lakshadweep Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "14:30",
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-11-26",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Corals"
+      },
+      {
+        "calls": [
+          {
+            "arr": "07:00",
+            "dep": null,
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-11-27",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Arabian Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": "08:00",
+            "dep": "11:00",
+            "port": "AMN"
+          },
+          {
+            "arr": "14:00",
+            "dep": "17:00",
+            "port": "KDT"
+          }
+        ],
+        "date": "2026-11-27",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Lakshadweep Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": "08:00",
+            "dep": "11:00",
+            "port": "KLT"
+          },
+          {
+            "arr": "14:00",
+            "dep": "16:00",
+            "port": "CHT"
+          }
+        ],
+        "date": "2026-11-27",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Corals"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "18:00",
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-11-28",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Arabian Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": "07:00",
+            "dep": null,
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-11-28",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Lakshadweep Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": "07:00",
+            "dep": "08:30",
+            "port": "BTR"
+          },
+          {
+            "arr": "11:00",
+            "dep": "13:30",
+            "port": "CHT"
+          },
+          {
+            "arr": "15:30",
+            "dep": null,
+            "port": "KLT"
+          }
+        ],
+        "date": "2026-11-28",
+        "note": "070-0830 read as 07:00-08:30; departure from KLT not printed",
+        "status": "scheduled",
+        "vessel": "MV Corals"
+      },
+      {
+        "calls": [
+          {
+            "arr": "08:00",
+            "dep": "11:00",
+            "port": "AND"
+          },
+          {
+            "arr": "14:00",
+            "dep": "17:00",
+            "port": "KLP"
+          }
+        ],
+        "date": "2026-11-29",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Arabian Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "12:30",
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-11-29",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Lakshadweep Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": "07:00",
+            "dep": null,
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-11-29",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Corals"
+      },
+      {
+        "calls": [
+          {
+            "arr": "07:00",
+            "dep": null,
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-11-30",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Arabian Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": "08:00",
+            "dep": "11:00",
+            "port": "AGT"
+          },
+          {
+            "arr": "14:00",
+            "dep": "16:00",
+            "port": "KVT"
+          }
+        ],
+        "date": "2026-11-30",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Lakshadweep Sea"
+      },
+      {
+        "calls": [],
+        "date": "2026-11-30",
+        "note": null,
+        "status": "no_service",
+        "vessel": "MV Corals"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "18:00",
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-01",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Arabian Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": "07:00",
+            "dep": null,
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-01",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Lakshadweep Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "14:30",
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-01",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Corals"
+      },
+      {
+        "calls": [
+          {
+            "arr": "08:00",
+            "dep": "11:00",
+            "port": "KLP"
+          },
+          {
+            "arr": "14:00",
+            "dep": "17:00",
+            "port": "AND"
+          }
+        ],
+        "date": "2026-12-02",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Arabian Sea"
+      },
+      {
+        "calls": [],
+        "date": "2026-12-02",
+        "note": null,
+        "status": "lay_up",
+        "vessel": "MV Lakshadweep Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": "08:00",
+            "dep": "13:00",
+            "port": "MCY"
+          }
+        ],
+        "date": "2026-12-02",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Corals"
+      },
+      {
+        "calls": [
+          {
+            "arr": "07:00",
+            "dep": null,
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-03",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Arabian Sea"
+      },
+      {
+        "calls": [],
+        "date": "2026-12-03",
+        "note": null,
+        "status": "lay_up",
+        "vessel": "MV Lakshadweep Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": "07:00",
+            "dep": null,
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-03",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Corals"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "12:30",
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-04",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Arabian Sea"
+      },
+      {
+        "calls": [],
+        "date": "2026-12-04",
+        "note": null,
+        "status": "lay_up",
+        "vessel": "MV Lakshadweep Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "14:30",
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-04",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Corals"
+      },
+      {
+        "calls": [
+          {
+            "arr": "08:00",
+            "dep": "11:00",
+            "port": "KVT"
+          },
+          {
+            "arr": "14:00",
+            "dep": "16:00",
+            "port": "AGT"
+          }
+        ],
+        "date": "2026-12-05",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Arabian Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "14:30",
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-05",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Lakshadweep Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": "08:00",
+            "dep": "11:00",
+            "port": "KDT"
+          },
+          {
+            "arr": "14:00",
+            "dep": "17:00",
+            "port": "AMN"
+          }
+        ],
+        "date": "2026-12-05",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Corals"
+      },
+      {
+        "calls": [
+          {
+            "arr": "07:00",
+            "dep": null,
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-06",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Arabian Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": "07:00",
+            "dep": "08:30",
+            "port": "KLT"
+          },
+          {
+            "arr": "11:00",
+            "dep": "13:30",
+            "port": "CHT"
+          },
+          {
+            "arr": "15:30",
+            "dep": null,
+            "port": "BTR"
+          }
+        ],
+        "date": "2026-12-06",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Lakshadweep Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": "07:00",
+            "dep": "18:00",
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-06",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Corals"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "14:30",
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-07",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Arabian Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": "08:00",
+            "dep": "11:00",
+            "port": "AGT"
+          },
+          {
+            "arr": "14:00",
+            "dep": "16:00",
+            "port": "KVT"
+          }
+        ],
+        "date": "2026-12-07",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Lakshadweep Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": "08:00",
+            "dep": "11:00",
+            "port": "AND"
+          },
+          {
+            "arr": "14:00",
+            "dep": "17:00",
+            "port": "KLP"
+          }
+        ],
+        "date": "2026-12-07",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Corals"
+      },
+      {
+        "calls": [
+          {
+            "arr": "08:00",
+            "dep": "13:00",
+            "port": "MCY"
+          }
+        ],
+        "date": "2026-12-08",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Arabian Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": "07:00",
+            "dep": null,
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-08",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Lakshadweep Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": "07:00",
+            "dep": null,
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-08",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Corals"
+      },
+      {
+        "calls": [
+          {
+            "arr": "07:00",
+            "dep": null,
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-09",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Arabian Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "14:30",
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-09",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Lakshadweep Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "14:30",
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-09",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Corals"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "18:00",
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-10",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Arabian Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": "08:00",
+            "dep": "11:00",
+            "port": "AMN"
+          },
+          {
+            "arr": "14:00",
+            "dep": "17:00",
+            "port": "KDT"
+          }
+        ],
+        "date": "2026-12-10",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Lakshadweep Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": "08:00",
+            "dep": "11:00",
+            "port": "KVT"
+          },
+          {
+            "arr": "14:00",
+            "dep": "16:00",
+            "port": "AGT"
+          }
+        ],
+        "date": "2026-12-10",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Corals"
+      },
+      {
+        "calls": [
+          {
+            "arr": "08:00",
+            "dep": "11:00",
+            "port": "AND"
+          },
+          {
+            "arr": "14:00",
+            "dep": "17:00",
+            "port": "KLP"
+          }
+        ],
+        "date": "2026-12-11",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Arabian Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": "07:00",
+            "dep": null,
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-11",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Lakshadweep Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": "08:00",
+            "dep": "13:00",
+            "port": "MCY"
+          }
+        ],
+        "date": "2026-12-11",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Corals"
+      },
+      {
+        "calls": [
+          {
+            "arr": "07:00",
+            "dep": null,
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-12",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Arabian Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "14:30",
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-12",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Lakshadweep Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": "07:00",
+            "dep": null,
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-12",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Corals"
+      },
+      {
+        "calls": [],
+        "date": "2026-12-13",
+        "note": null,
+        "status": "no_service",
+        "vessel": "MV Arabian Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": "08:00",
+            "dep": "13:00",
+            "port": "MCY"
+          }
+        ],
+        "date": "2026-12-13",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Lakshadweep Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "12:30",
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-13",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Corals"
+      },
+      {
+        "calls": [],
+        "date": "2026-12-14",
+        "note": null,
+        "status": "lay_up",
+        "vessel": "MV Arabian Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": "08:00",
+            "dep": "11:00",
+            "port": "AGT"
+          },
+          {
+            "arr": "14:00",
+            "dep": "16:00",
+            "port": "KVT"
+          }
+        ],
+        "date": "2026-12-14",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Lakshadweep Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": "08:00",
+            "dep": "11:00",
+            "port": "CHT"
+          },
+          {
+            "arr": "14:00",
+            "dep": "16:00",
+            "port": "KLT"
+          }
+        ],
+        "date": "2026-12-14",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Corals"
+      },
+      {
+        "calls": [],
+        "date": "2026-12-15",
+        "note": null,
+        "status": "lay_up",
+        "vessel": "MV Arabian Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": "07:00",
+            "dep": null,
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-15",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Lakshadweep Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": "07:00",
+            "dep": null,
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-15",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Corals"
+      },
+      {
+        "calls": [],
+        "date": "2026-12-16",
+        "note": null,
+        "status": "lay_up",
+        "vessel": "MV Arabian Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "18:00",
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-16",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Lakshadweep Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "12:30",
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-16",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Corals"
+      },
+      {
+        "calls": [],
+        "date": "2026-12-17",
+        "note": null,
+        "status": "lay_up",
+        "vessel": "MV Arabian Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": "08:00",
+            "dep": "11:00",
+            "port": "KLP"
+          },
+          {
+            "arr": "14:00",
+            "dep": "17:00",
+            "port": "AND"
+          }
+        ],
+        "date": "2026-12-17",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Lakshadweep Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": "08:00",
+            "dep": "11:00",
+            "port": "AGT"
+          },
+          {
+            "arr": "14:00",
+            "dep": "16:00",
+            "port": "KVT"
+          }
+        ],
+        "date": "2026-12-17",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Corals"
+      },
+      {
+        "calls": [],
+        "date": "2026-12-18",
+        "note": null,
+        "status": "lay_up",
+        "vessel": "MV Arabian Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": "07:00",
+            "dep": null,
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-18",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Lakshadweep Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": "07:00",
+            "dep": null,
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-18",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Corals"
+      },
+      {
+        "calls": [],
+        "date": "2026-12-19",
+        "note": null,
+        "status": "lay_up",
+        "vessel": "MV Arabian Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "14:30",
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-19",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Lakshadweep Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "14:30",
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-19",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Corals"
+      },
+      {
+        "calls": [],
+        "date": "2026-12-20",
+        "note": null,
+        "status": "lay_up",
+        "vessel": "MV Arabian Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": "08:00",
+            "dep": "11:00",
+            "port": "KLT"
+          },
+          {
+            "arr": "14:00",
+            "dep": "16:00",
+            "port": "CHT"
+          }
+        ],
+        "date": "2026-12-20",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Lakshadweep Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": "08:00",
+            "dep": "11:00",
+            "port": "AMN"
+          },
+          {
+            "arr": "14:00",
+            "dep": "17:00",
+            "port": "KDT"
+          }
+        ],
+        "date": "2026-12-20",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Corals"
+      },
+      {
+        "calls": [],
+        "date": "2026-12-21",
+        "note": null,
+        "status": "lay_up",
+        "vessel": "MV Arabian Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": "07:00",
+            "dep": "08:30",
+            "port": "BTR"
+          },
+          {
+            "arr": "11:00",
+            "dep": "13:30",
+            "port": "CHT"
+          },
+          {
+            "arr": "15:30",
+            "dep": null,
+            "port": "KLT"
+          }
+        ],
+        "date": "2026-12-21",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Lakshadweep Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": "07:00",
+            "dep": null,
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-21",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Corals"
+      },
+      {
+        "calls": [],
+        "date": "2026-12-22",
+        "note": null,
+        "status": "lay_up",
+        "vessel": "MV Arabian Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": "07:00",
+            "dep": null,
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-22",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Lakshadweep Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "14:30",
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-22",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Corals"
+      },
+      {
+        "calls": [],
+        "date": "2026-12-23",
+        "note": null,
+        "status": "lay_up",
+        "vessel": "MV Arabian Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "14:30",
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-23",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Lakshadweep Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": "08:00",
+            "dep": "13:00",
+            "port": "MCY"
+          }
+        ],
+        "date": "2026-12-23",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Corals"
+      },
+      {
+        "calls": [],
+        "date": "2026-12-24",
+        "note": null,
+        "status": "lay_up",
+        "vessel": "MV Arabian Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": "08:00",
+            "dep": "11:00",
+            "port": "KVT"
+          },
+          {
+            "arr": "14:00",
+            "dep": "16:00",
+            "port": "AGT"
+          }
+        ],
+        "date": "2026-12-24",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Lakshadweep Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": "08:00",
+            "dep": "11:00",
+            "port": "AGT"
+          },
+          {
+            "arr": "14:00",
+            "dep": "16:00",
+            "port": "KVT"
+          }
+        ],
+        "date": "2026-12-24",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Corals"
+      },
+      {
+        "calls": [],
+        "date": "2026-12-25",
+        "note": null,
+        "status": "lay_up",
+        "vessel": "MV Arabian Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": "07:00",
+            "dep": null,
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-25",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Lakshadweep Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "14:30",
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-25",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Corals"
+      },
+      {
+        "calls": [],
+        "date": "2026-12-26",
+        "note": null,
+        "status": "lay_up",
+        "vessel": "MV Arabian Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "18:00",
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-26",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Lakshadweep Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": "08:00",
+            "dep": "11:00",
+            "port": "KLP"
+          },
+          {
+            "arr": "14:00",
+            "dep": "17:00",
+            "port": "AND"
+          }
+        ],
+        "date": "2026-12-26",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Corals"
+      },
+      {
+        "calls": [],
+        "date": "2026-12-27",
+        "note": null,
+        "status": "lay_up",
+        "vessel": "MV Arabian Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "14:30",
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-27",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Lakshadweep Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "18:00",
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-27",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Corals"
+      },
+      {
+        "calls": [],
+        "date": "2026-12-28",
+        "note": null,
+        "status": "lay_up",
+        "vessel": "MV Arabian Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": "08:00",
+            "dep": "11:00",
+            "port": "KDT"
+          },
+          {
+            "arr": "14:00",
+            "dep": "17:00",
+            "port": "AMN"
+          }
+        ],
+        "date": "2026-12-28",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Lakshadweep Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": "07:00",
+            "dep": null,
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-28",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Corals"
+      },
+      {
+        "calls": [],
+        "date": "2026-12-29",
+        "note": null,
+        "status": "lay_up",
+        "vessel": "MV Arabian Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": "07:00",
+            "dep": null,
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-29",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Lakshadweep Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "14:30",
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-29",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Corals"
+      },
+      {
+        "calls": [],
+        "date": "2026-12-30",
+        "note": null,
+        "status": "lay_up",
+        "vessel": "MV Arabian Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "14:30",
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-30",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Lakshadweep Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": "08:00",
+            "dep": "11:00",
+            "port": "KLT"
+          },
+          {
+            "arr": "14:00",
+            "dep": "16:00",
+            "port": "CHT"
+          }
+        ],
+        "date": "2026-12-30",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Corals"
+      },
+      {
+        "calls": [],
+        "date": "2026-12-31",
+        "note": null,
+        "status": "lay_up",
+        "vessel": "MV Arabian Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": "08:00",
+            "dep": "13:00",
+            "port": "MCY"
+          }
+        ],
+        "date": "2026-12-31",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Lakshadweep Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "14:30",
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-31",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Corals"
+      },
+      {
+        "calls": [],
+        "date": "2027-01-01",
+        "note": null,
+        "status": "lay_up",
+        "vessel": "MV Arabian Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": "07:00",
+            "dep": null,
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2027-01-01",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Lakshadweep Sea"
+      },
+      {
+        "calls": [],
+        "date": "2027-01-01",
+        "note": null,
+        "status": "no_service",
+        "vessel": "MV Corals"
+      }
+    ],
+    "vessels_covered": [
+      "MV Arabian Sea",
+      "MV Lakshadweep Sea",
+      "MV Corals"
+    ]
+  },
+  "result": {
+    "bookings": [],
+    "changes": [],
+    "coverage_from": "2026-11-25",
+    "coverage_to": "2027-01-01",
+    "kind": "full_schedule",
+    "movements": [],
+    "summary": "Ship schedule of MV Arabian Sea, MV Lakshadweep Sea and MV Corals, 25 Nov 2026 to 1 Jan 2027.",
+    "vessel_days": [
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "14:30",
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-11-25",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "ARABIAN_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": "07:00",
+            "dep": null,
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-11-25",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "LAKSHADWEEP_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "18:00",
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-11-25",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "CORALS"
+      },
+      {
+        "calls": [
+          {
+            "arr": "08:00",
+            "dep": "11:00",
+            "port": "KVT"
+          },
+          {
+            "arr": "14:00",
+            "dep": "16:00",
+            "port": "AGT"
+          }
+        ],
+        "date": "2026-11-26",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "ARABIAN_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "14:30",
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-11-26",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "LAKSHADWEEP_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "14:30",
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-11-26",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "CORALS"
+      },
+      {
+        "calls": [
+          {
+            "arr": "07:00",
+            "dep": null,
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-11-27",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "ARABIAN_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": "08:00",
+            "dep": "11:00",
+            "port": "AMN"
+          },
+          {
+            "arr": "14:00",
+            "dep": "17:00",
+            "port": "KDT"
+          }
+        ],
+        "date": "2026-11-27",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "LAKSHADWEEP_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": "08:00",
+            "dep": "11:00",
+            "port": "KLT"
+          },
+          {
+            "arr": "14:00",
+            "dep": "16:00",
+            "port": "CHT"
+          }
+        ],
+        "date": "2026-11-27",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "CORALS"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "18:00",
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-11-28",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "ARABIAN_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": "07:00",
+            "dep": null,
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-11-28",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "LAKSHADWEEP_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": "07:00",
+            "dep": "08:30",
+            "port": "BTR"
+          },
+          {
+            "arr": "11:00",
+            "dep": "13:30",
+            "port": "CHT"
+          },
+          {
+            "arr": "15:30",
+            "dep": null,
+            "port": "KLT"
+          }
+        ],
+        "date": "2026-11-28",
+        "note": "070-0830 read as 07:00-08:30; departure from KLT not printed",
+        "status": "scheduled",
+        "vessel": "CORALS"
+      },
+      {
+        "calls": [
+          {
+            "arr": "08:00",
+            "dep": "11:00",
+            "port": "AND"
+          },
+          {
+            "arr": "14:00",
+            "dep": "17:00",
+            "port": "KLP"
+          }
+        ],
+        "date": "2026-11-29",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "ARABIAN_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "12:30",
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-11-29",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "LAKSHADWEEP_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": "07:00",
+            "dep": null,
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-11-29",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "CORALS"
+      },
+      {
+        "calls": [
+          {
+            "arr": "07:00",
+            "dep": null,
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-11-30",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "ARABIAN_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": "08:00",
+            "dep": "11:00",
+            "port": "AGT"
+          },
+          {
+            "arr": "14:00",
+            "dep": "16:00",
+            "port": "KVT"
+          }
+        ],
+        "date": "2026-11-30",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "LAKSHADWEEP_SEA"
+      },
+      {
+        "calls": [],
+        "date": "2026-11-30",
+        "note": null,
+        "status": "no_service",
+        "vessel": "CORALS"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "18:00",
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-01",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "ARABIAN_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": "07:00",
+            "dep": null,
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-01",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "LAKSHADWEEP_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "14:30",
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-01",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "CORALS"
+      },
+      {
+        "calls": [
+          {
+            "arr": "08:00",
+            "dep": "11:00",
+            "port": "KLP"
+          },
+          {
+            "arr": "14:00",
+            "dep": "17:00",
+            "port": "AND"
+          }
+        ],
+        "date": "2026-12-02",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "ARABIAN_SEA"
+      },
+      {
+        "calls": [],
+        "date": "2026-12-02",
+        "note": null,
+        "status": "lay_up",
+        "vessel": "LAKSHADWEEP_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": "08:00",
+            "dep": "13:00",
+            "port": "MCY"
+          }
+        ],
+        "date": "2026-12-02",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "CORALS"
+      },
+      {
+        "calls": [
+          {
+            "arr": "07:00",
+            "dep": null,
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-03",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "ARABIAN_SEA"
+      },
+      {
+        "calls": [],
+        "date": "2026-12-03",
+        "note": null,
+        "status": "lay_up",
+        "vessel": "LAKSHADWEEP_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": "07:00",
+            "dep": null,
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-03",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "CORALS"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "12:30",
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-04",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "ARABIAN_SEA"
+      },
+      {
+        "calls": [],
+        "date": "2026-12-04",
+        "note": null,
+        "status": "lay_up",
+        "vessel": "LAKSHADWEEP_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "14:30",
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-04",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "CORALS"
+      },
+      {
+        "calls": [
+          {
+            "arr": "08:00",
+            "dep": "11:00",
+            "port": "KVT"
+          },
+          {
+            "arr": "14:00",
+            "dep": "16:00",
+            "port": "AGT"
+          }
+        ],
+        "date": "2026-12-05",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "ARABIAN_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "14:30",
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-05",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "LAKSHADWEEP_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": "08:00",
+            "dep": "11:00",
+            "port": "KDT"
+          },
+          {
+            "arr": "14:00",
+            "dep": "17:00",
+            "port": "AMN"
+          }
+        ],
+        "date": "2026-12-05",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "CORALS"
+      },
+      {
+        "calls": [
+          {
+            "arr": "07:00",
+            "dep": null,
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-06",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "ARABIAN_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": "07:00",
+            "dep": "08:30",
+            "port": "KLT"
+          },
+          {
+            "arr": "11:00",
+            "dep": "13:30",
+            "port": "CHT"
+          },
+          {
+            "arr": "15:30",
+            "dep": null,
+            "port": "BTR"
+          }
+        ],
+        "date": "2026-12-06",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "LAKSHADWEEP_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": "07:00",
+            "dep": "18:00",
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-06",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "CORALS"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "14:30",
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-07",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "ARABIAN_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": "08:00",
+            "dep": "11:00",
+            "port": "AGT"
+          },
+          {
+            "arr": "14:00",
+            "dep": "16:00",
+            "port": "KVT"
+          }
+        ],
+        "date": "2026-12-07",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "LAKSHADWEEP_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": "08:00",
+            "dep": "11:00",
+            "port": "AND"
+          },
+          {
+            "arr": "14:00",
+            "dep": "17:00",
+            "port": "KLP"
+          }
+        ],
+        "date": "2026-12-07",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "CORALS"
+      },
+      {
+        "calls": [
+          {
+            "arr": "08:00",
+            "dep": "13:00",
+            "port": "MCY"
+          }
+        ],
+        "date": "2026-12-08",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "ARABIAN_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": "07:00",
+            "dep": null,
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-08",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "LAKSHADWEEP_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": "07:00",
+            "dep": null,
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-08",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "CORALS"
+      },
+      {
+        "calls": [
+          {
+            "arr": "07:00",
+            "dep": null,
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-09",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "ARABIAN_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "14:30",
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-09",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "LAKSHADWEEP_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "14:30",
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-09",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "CORALS"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "18:00",
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-10",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "ARABIAN_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": "08:00",
+            "dep": "11:00",
+            "port": "AMN"
+          },
+          {
+            "arr": "14:00",
+            "dep": "17:00",
+            "port": "KDT"
+          }
+        ],
+        "date": "2026-12-10",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "LAKSHADWEEP_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": "08:00",
+            "dep": "11:00",
+            "port": "KVT"
+          },
+          {
+            "arr": "14:00",
+            "dep": "16:00",
+            "port": "AGT"
+          }
+        ],
+        "date": "2026-12-10",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "CORALS"
+      },
+      {
+        "calls": [
+          {
+            "arr": "08:00",
+            "dep": "11:00",
+            "port": "AND"
+          },
+          {
+            "arr": "14:00",
+            "dep": "17:00",
+            "port": "KLP"
+          }
+        ],
+        "date": "2026-12-11",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "ARABIAN_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": "07:00",
+            "dep": null,
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-11",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "LAKSHADWEEP_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": "08:00",
+            "dep": "13:00",
+            "port": "MCY"
+          }
+        ],
+        "date": "2026-12-11",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "CORALS"
+      },
+      {
+        "calls": [
+          {
+            "arr": "07:00",
+            "dep": null,
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-12",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "ARABIAN_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "14:30",
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-12",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "LAKSHADWEEP_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": "07:00",
+            "dep": null,
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-12",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "CORALS"
+      },
+      {
+        "calls": [],
+        "date": "2026-12-13",
+        "note": null,
+        "status": "no_service",
+        "vessel": "ARABIAN_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": "08:00",
+            "dep": "13:00",
+            "port": "MCY"
+          }
+        ],
+        "date": "2026-12-13",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "LAKSHADWEEP_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "12:30",
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-13",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "CORALS"
+      },
+      {
+        "calls": [],
+        "date": "2026-12-14",
+        "note": null,
+        "status": "lay_up",
+        "vessel": "ARABIAN_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": "08:00",
+            "dep": "11:00",
+            "port": "AGT"
+          },
+          {
+            "arr": "14:00",
+            "dep": "16:00",
+            "port": "KVT"
+          }
+        ],
+        "date": "2026-12-14",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "LAKSHADWEEP_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": "08:00",
+            "dep": "11:00",
+            "port": "CHT"
+          },
+          {
+            "arr": "14:00",
+            "dep": "16:00",
+            "port": "KLT"
+          }
+        ],
+        "date": "2026-12-14",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "CORALS"
+      },
+      {
+        "calls": [],
+        "date": "2026-12-15",
+        "note": null,
+        "status": "lay_up",
+        "vessel": "ARABIAN_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": "07:00",
+            "dep": null,
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-15",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "LAKSHADWEEP_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": "07:00",
+            "dep": null,
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-15",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "CORALS"
+      },
+      {
+        "calls": [],
+        "date": "2026-12-16",
+        "note": null,
+        "status": "lay_up",
+        "vessel": "ARABIAN_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "18:00",
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-16",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "LAKSHADWEEP_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "12:30",
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-16",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "CORALS"
+      },
+      {
+        "calls": [],
+        "date": "2026-12-17",
+        "note": null,
+        "status": "lay_up",
+        "vessel": "ARABIAN_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": "08:00",
+            "dep": "11:00",
+            "port": "KLP"
+          },
+          {
+            "arr": "14:00",
+            "dep": "17:00",
+            "port": "AND"
+          }
+        ],
+        "date": "2026-12-17",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "LAKSHADWEEP_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": "08:00",
+            "dep": "11:00",
+            "port": "AGT"
+          },
+          {
+            "arr": "14:00",
+            "dep": "16:00",
+            "port": "KVT"
+          }
+        ],
+        "date": "2026-12-17",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "CORALS"
+      },
+      {
+        "calls": [],
+        "date": "2026-12-18",
+        "note": null,
+        "status": "lay_up",
+        "vessel": "ARABIAN_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": "07:00",
+            "dep": null,
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-18",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "LAKSHADWEEP_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": "07:00",
+            "dep": null,
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-18",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "CORALS"
+      },
+      {
+        "calls": [],
+        "date": "2026-12-19",
+        "note": null,
+        "status": "lay_up",
+        "vessel": "ARABIAN_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "14:30",
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-19",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "LAKSHADWEEP_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "14:30",
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-19",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "CORALS"
+      },
+      {
+        "calls": [],
+        "date": "2026-12-20",
+        "note": null,
+        "status": "lay_up",
+        "vessel": "ARABIAN_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": "08:00",
+            "dep": "11:00",
+            "port": "KLT"
+          },
+          {
+            "arr": "14:00",
+            "dep": "16:00",
+            "port": "CHT"
+          }
+        ],
+        "date": "2026-12-20",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "LAKSHADWEEP_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": "08:00",
+            "dep": "11:00",
+            "port": "AMN"
+          },
+          {
+            "arr": "14:00",
+            "dep": "17:00",
+            "port": "KDT"
+          }
+        ],
+        "date": "2026-12-20",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "CORALS"
+      },
+      {
+        "calls": [],
+        "date": "2026-12-21",
+        "note": null,
+        "status": "lay_up",
+        "vessel": "ARABIAN_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": "07:00",
+            "dep": "08:30",
+            "port": "BTR"
+          },
+          {
+            "arr": "11:00",
+            "dep": "13:30",
+            "port": "CHT"
+          },
+          {
+            "arr": "15:30",
+            "dep": null,
+            "port": "KLT"
+          }
+        ],
+        "date": "2026-12-21",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "LAKSHADWEEP_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": "07:00",
+            "dep": null,
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-21",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "CORALS"
+      },
+      {
+        "calls": [],
+        "date": "2026-12-22",
+        "note": null,
+        "status": "lay_up",
+        "vessel": "ARABIAN_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": "07:00",
+            "dep": null,
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-22",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "LAKSHADWEEP_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "14:30",
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-22",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "CORALS"
+      },
+      {
+        "calls": [],
+        "date": "2026-12-23",
+        "note": null,
+        "status": "lay_up",
+        "vessel": "ARABIAN_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "14:30",
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-23",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "LAKSHADWEEP_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": "08:00",
+            "dep": "13:00",
+            "port": "MCY"
+          }
+        ],
+        "date": "2026-12-23",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "CORALS"
+      },
+      {
+        "calls": [],
+        "date": "2026-12-24",
+        "note": null,
+        "status": "lay_up",
+        "vessel": "ARABIAN_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": "08:00",
+            "dep": "11:00",
+            "port": "KVT"
+          },
+          {
+            "arr": "14:00",
+            "dep": "16:00",
+            "port": "AGT"
+          }
+        ],
+        "date": "2026-12-24",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "LAKSHADWEEP_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": "08:00",
+            "dep": "11:00",
+            "port": "AGT"
+          },
+          {
+            "arr": "14:00",
+            "dep": "16:00",
+            "port": "KVT"
+          }
+        ],
+        "date": "2026-12-24",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "CORALS"
+      },
+      {
+        "calls": [],
+        "date": "2026-12-25",
+        "note": null,
+        "status": "lay_up",
+        "vessel": "ARABIAN_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": "07:00",
+            "dep": null,
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-25",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "LAKSHADWEEP_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "14:30",
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-25",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "CORALS"
+      },
+      {
+        "calls": [],
+        "date": "2026-12-26",
+        "note": null,
+        "status": "lay_up",
+        "vessel": "ARABIAN_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "18:00",
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-26",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "LAKSHADWEEP_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": "08:00",
+            "dep": "11:00",
+            "port": "KLP"
+          },
+          {
+            "arr": "14:00",
+            "dep": "17:00",
+            "port": "AND"
+          }
+        ],
+        "date": "2026-12-26",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "CORALS"
+      },
+      {
+        "calls": [],
+        "date": "2026-12-27",
+        "note": null,
+        "status": "lay_up",
+        "vessel": "ARABIAN_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "14:30",
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-27",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "LAKSHADWEEP_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "18:00",
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-27",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "CORALS"
+      },
+      {
+        "calls": [],
+        "date": "2026-12-28",
+        "note": null,
+        "status": "lay_up",
+        "vessel": "ARABIAN_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": "08:00",
+            "dep": "11:00",
+            "port": "KDT"
+          },
+          {
+            "arr": "14:00",
+            "dep": "17:00",
+            "port": "AMN"
+          }
+        ],
+        "date": "2026-12-28",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "LAKSHADWEEP_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": "07:00",
+            "dep": null,
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-28",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "CORALS"
+      },
+      {
+        "calls": [],
+        "date": "2026-12-29",
+        "note": null,
+        "status": "lay_up",
+        "vessel": "ARABIAN_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": "07:00",
+            "dep": null,
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-29",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "LAKSHADWEEP_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "14:30",
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-29",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "CORALS"
+      },
+      {
+        "calls": [],
+        "date": "2026-12-30",
+        "note": null,
+        "status": "lay_up",
+        "vessel": "ARABIAN_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "14:30",
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-30",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "LAKSHADWEEP_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": "08:00",
+            "dep": "11:00",
+            "port": "KLT"
+          },
+          {
+            "arr": "14:00",
+            "dep": "16:00",
+            "port": "CHT"
+          }
+        ],
+        "date": "2026-12-30",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "CORALS"
+      },
+      {
+        "calls": [],
+        "date": "2026-12-31",
+        "note": null,
+        "status": "lay_up",
+        "vessel": "ARABIAN_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": "08:00",
+            "dep": "13:00",
+            "port": "MCY"
+          }
+        ],
+        "date": "2026-12-31",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "LAKSHADWEEP_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "14:30",
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-31",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "CORALS"
+      },
+      {
+        "calls": [],
+        "date": "2027-01-01",
+        "note": null,
+        "status": "lay_up",
+        "vessel": "ARABIAN_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": "07:00",
+            "dep": null,
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2027-01-01",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "LAKSHADWEEP_SEA"
+      },
+      {
+        "calls": [],
+        "date": "2027-01-01",
+        "note": null,
+        "status": "no_service",
+        "vessel": "CORALS"
+      }
+    ],
+    "vessels_covered": [
+      "ARABIAN_SEA",
+      "LAKSHADWEEP_SEA",
+      "CORALS"
+    ]
+  },
+  "source_ref": "irctc:913433131411699799:v1",
+  "status": "ok"
+}
