@@ -61,7 +61,7 @@ Other tables: `trip` and `trip_call` (each voyage with all its stops), `vessel_d
 ### How it is built
 
 1. **Extract, once a day.** A scheduled Claude task (run under the owner's Claude plan, so there is no API key and no per-call bill) does the reading:
-   - `python -m extractor.work prepare` writes `work/` with every alert version not yet extracted and up to 250 relevant Telegram posts, newest first, in batches of 25. A keyword filter first drops cargo, helicopter and other posts. Schedule PDFs come with their `pdftotext -layout` text.
+   - `python -m extractor.work prepare` writes `work/` with every alert version not yet extracted and up to 250 relevant Telegram posts from 1 Jan 2025 on, newest first, in batches of 25 (older posts stay in the raw archive but are not extracted). A keyword filter first drops cargo, helicopter and other posts. Schedule PDFs come with their `pdftotext -layout` text.
    - Claude follows `work/INSTRUCTIONS.md` (the rules in `extractor/prompts.py` plus a fixed JSON schema) and writes one answer per task to `work/out/`.
    - `python -m extractor.work ingest` checks every answer in code (known ports and vessels, valid times and dates, dates inside the schedule's range), drops records that cannot be read, keeps the problems for review, and saves the results under `data/extracted/`.
    - The task commits `data/extracted/` and pushes. That triggers the **Build database** workflow, which runs step 2 and uploads the database.
