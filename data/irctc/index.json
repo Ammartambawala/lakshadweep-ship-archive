@@ -187,6 +187,7 @@
     "id": "922835606467872206",
     "last_changed_at": "2026-12-21T14:31:43Z",
     "last_hash": "824802ef8bc14a7f51a8fc6d787d09ae52049f0e7f5bfa392167d8b06642c7a8",
+    "removed_at": "2026-12-22T11:15:48Z",
     "title": "TICKET BOOKING TIME OF HSC’s on 22.12.2026",
     "type": "ALERTS",
     "versions": 1
@@ -197,6 +198,7 @@
     "id": "922852396145150952",
     "last_changed_at": "2026-12-21T14:31:43Z",
     "last_hash": "bb724f195f5fa1883367b40812ade27d88bb838bc7037d4d54b6f94bae4112bb",
+    "removed_at": "2026-12-22T11:15:48Z",
     "title": "Information",
     "type": "ALERTS",
     "versions": 1
@@ -207,6 +209,7 @@
     "id": "922859596469076602",
     "last_changed_at": "2026-12-21T14:40:54Z",
     "last_hash": "492991df9e2665eb5222bceb7fa7f363ce6b88f980414cac69dae3128f42eba3",
+    "removed_at": "2026-12-22T11:15:48Z",
     "title": "Postponement of Sailing Schedule of HSC Valiyapani from Kochi",
     "type": "ALERTS",
     "versions": 1
@@ -217,6 +220,7 @@
     "id": "922898710262285039",
     "last_changed_at": "2026-12-21T17:28:05Z",
     "last_hash": "f1fbf0c32c7637e08b64d91625a51f60898cdfe4655efd1f034d403f1d85b7df",
+    "removed_at": "2026-12-22T11:15:48Z",
     "title": "Additional Schedule HSC BLUE MARLIN ON 22.12.2026",
     "type": "ALERTS",
     "versions": 1
@@ -258,6 +262,7 @@
     "id": "922922991746648060",
     "last_changed_at": "2026-12-21T22:29:55Z",
     "last_hash": "d856d15fc8816c356756819def228c0f00462503dfd3f181ee309c0ce159615f",
+    "removed_at": "2026-12-22T11:15:48Z",
     "title": "Cancellation of Published HSC Schedule",
     "type": "ALERTS",
     "versions": 1
@@ -269,6 +274,46 @@
     "last_changed_at": "2026-12-21T22:29:55Z",
     "last_hash": "8299468887a900cfb57c07962a37572ab29df11aa484ee23238628d382c25118",
     "title": "Ticket booking information",
+    "type": "ALERTS",
+    "versions": 1
+  },
+  "923150050778178557": {
+    "dir": "2026-12/923150050778178557",
+    "documents": [
+      {
+        "bytes": 708756,
+        "content_type": "application/pdf",
+        "fetched_at": "2026-12-22T11:15:49Z",
+        "file": "988e8bf0-cde6-4af8-b9ad-462dacbdbcd1.pdf",
+        "sha256": "e89b1426981e6d3cf094c71d6bfff5d65d089c2d9a92f362647123d59ea4ca0a",
+        "url": "https://lakshdweep-cdn.ipsator.com/988e8bf0-cde6-4af8-b9ad-462dacbdbcd1.pdf"
+      }
+    ],
+    "first_seen_at": "2026-12-22T11:15:48Z",
+    "id": "923150050778178557",
+    "last_changed_at": "2026-12-22T11:15:48Z",
+    "last_hash": "c2f0a6be460f1c4cd35fb0ab32918a4ffd3a79ce667ba30596ead5d9aff30977",
+    "title": "Revised HSC Schedule from 22 DEC to 26 DEC 2026",
+    "type": "ALERTS",
+    "versions": 1
+  },
+  "923159992121715929": {
+    "dir": "2026-12/923159992121715929",
+    "first_seen_at": "2026-12-22T11:15:48Z",
+    "id": "923159992121715929",
+    "last_changed_at": "2026-12-22T11:15:48Z",
+    "last_hash": "48815539f7d770f74de06154f49658ebbb777eff7203c92507dfd1f178bf7970",
+    "title": "HSC Booking information on 22.12.2026",
+    "type": "ALERTS",
+    "versions": 1
+  },
+  "923168199410320307": {
+    "dir": "2026-12/923168199410320307",
+    "first_seen_at": "2026-12-22T11:15:48Z",
+    "id": "923168199410320307",
+    "last_changed_at": "2026-12-22T11:15:48Z",
+    "last_hash": "3e1f8f324ea50f4103b5880a9632c4c1df903bd5a8b09d74e28f6a2d3d9b5e27",
+    "title": "TICKET BOOKING TIME OF HSC’s on 23.12.2026",
     "type": "ALERTS",
     "versions": 1
   }
