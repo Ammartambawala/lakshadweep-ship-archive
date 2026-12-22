@@ -1,0 +1,273 @@
+{
+  "extracted_at": "2026-12-22T17:53:37Z",
+  "model": "claude-opus-5-6",
+  "problems": [],
+  "prompt_version": "2026-12-21.1",
+  "published_at": "2026-12-22T00:16:28",
+  "raw_output": {
+    "bookings": [],
+    "changes": [
+      {
+        "action": "rerouted",
+        "date": "2026-12-22",
+        "new_calls": [
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KVT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "AGT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KVT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "AGT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KVT"
+          }
+        ],
+        "new_date": null,
+        "reason": "technical reasons",
+        "route": null,
+        "vessel": "HSC Cheriyapani"
+      }
+    ],
+    "coverage_from": null,
+    "coverage_to": null,
+    "kind": "revision",
+    "movements": [],
+    "summary": "HSC sailings for 22 Dec revised: only Cheriyapani, Black Marlin and Skip Jack run; the previously published schedules of all other HSCs (not named) are cancelled for technical reasons.",
+    "vessel_days": [
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KVT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "AGT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KVT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "AGT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KVT"
+          }
+        ],
+        "date": "2026-12-22",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "HSC Cheriyapani"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KVT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KLT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "CHT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KVT"
+          }
+        ],
+        "date": "2026-12-22",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "HSC Black Marlin"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KVT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KLP"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KVT"
+          }
+        ],
+        "date": "2026-12-22",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "HSC Skip Jack"
+      }
+    ],
+    "vessels_covered": []
+  },
+  "result": {
+    "bookings": [],
+    "changes": [
+      {
+        "action": "rerouted",
+        "date": "2026-12-22",
+        "new_calls": [
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KVT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "AGT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KVT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "AGT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KVT"
+          }
+        ],
+        "new_date": null,
+        "reason": "technical reasons",
+        "route": null,
+        "vessel": "CHERIYAPANI"
+      }
+    ],
+    "coverage_from": null,
+    "coverage_to": null,
+    "kind": "revision",
+    "movements": [],
+    "summary": "HSC sailings for 22 Dec revised: only Cheriyapani, Black Marlin and Skip Jack run; the previously published schedules of all other HSCs (not named) are cancelled for technical reasons.",
+    "vessel_days": [
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KVT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "AGT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KVT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "AGT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KVT"
+          }
+        ],
+        "date": "2026-12-22",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "CHERIYAPANI"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KVT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KLT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "CHT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KVT"
+          }
+        ],
+        "date": "2026-12-22",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "BLACK_MARLIN"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KVT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KLP"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KVT"
+          }
+        ],
+        "date": "2026-12-22",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "SKIP_JACK"
+      }
+    ],
+    "vessels_covered": []
+  },
+  "source_ref": "irctc:922922991746648060:v1",
+  "status": "ok"
+}

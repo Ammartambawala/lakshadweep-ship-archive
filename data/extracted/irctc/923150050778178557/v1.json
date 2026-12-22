@@ -1,0 +1,1297 @@
+{
+  "extracted_at": "2026-12-22T17:53:37Z",
+  "model": "claude-opus-5-6",
+  "problems": [],
+  "prompt_version": "2026-12-21.1",
+  "published_at": "2026-12-22T15:18:43",
+  "raw_output": {
+    "bookings": [],
+    "changes": [],
+    "coverage_from": "2026-12-22",
+    "coverage_to": "2026-12-26",
+    "kind": "full_schedule",
+    "movements": [],
+    "summary": "Revised HSC schedule for 22 to 26 Dec 2026 (the PDF heading says to 31 Dec, but the title and grid end on 26 Dec).",
+    "vessel_days": [
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-22",
+        "note": "Cell shows only KOCHI, no sailing.",
+        "status": "scheduled",
+        "vessel": "HSC Valiyapani"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-22",
+        "note": "Cell shows only KOCHI, no sailing.",
+        "status": "scheduled",
+        "vessel": "HSC Parali"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "06:30",
+            "port": "KVT"
+          },
+          {
+            "arr": "08:30",
+            "dep": "09:00",
+            "port": "AGT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KVT"
+          }
+        ],
+        "date": "2026-12-22",
+        "note": "Printed \"0600-0630/0830-0900/1330/1500\": two times after Agatti for one port, so the final arrival is left out.",
+        "status": "scheduled",
+        "vessel": "HSC Cheriyapani"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "06:30",
+            "port": "KVT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KLT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "CHT"
+          },
+          {
+            "arr": "15:00",
+            "dep": null,
+            "port": "KVT"
+          }
+        ],
+        "date": "2026-12-22",
+        "note": "Fewer times than ports printed (\"0600-0630/1100-1130/1500\"); only the first departure and last arrival are placed.",
+        "status": "scheduled",
+        "vessel": "UNKNOWN column 4: 50"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "06:30",
+            "port": "KVT"
+          },
+          {
+            "arr": "11:00",
+            "dep": "11:30",
+            "port": "KLP"
+          },
+          {
+            "arr": "14:00",
+            "dep": null,
+            "port": "KVT"
+          }
+        ],
+        "date": "2026-12-22",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "UNKNOWN column 5: 50"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "06:30",
+            "port": "KOCHI"
+          },
+          {
+            "arr": "15:00",
+            "dep": null,
+            "port": "AND"
+          }
+        ],
+        "date": "2026-12-23",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "HSC Valiyapani"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "06:30",
+            "port": "KOCHI"
+          },
+          {
+            "arr": "17:00",
+            "dep": null,
+            "port": "AND"
+          }
+        ],
+        "date": "2026-12-23",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "HSC Parali"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "06:30",
+            "port": "KVT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KDT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "CHT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KLT"
+          },
+          {
+            "arr": "15:00",
+            "dep": null,
+            "port": "KVT"
+          }
+        ],
+        "date": "2026-12-23",
+        "note": "Fewer times than ports printed (\"0600-0630/1100-1130/1500\"); only the first departure and last arrival are placed.",
+        "status": "scheduled",
+        "vessel": "HSC Cheriyapani"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "06:30",
+            "port": "KVT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "AGT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KVT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "AGT"
+          },
+          {
+            "arr": "15:00",
+            "dep": null,
+            "port": "KVT"
+          }
+        ],
+        "date": "2026-12-23",
+        "note": "Fewer times than ports printed (\"0600-0630/1100-1130/1500\"); only the first departure and last arrival are placed.",
+        "status": "scheduled",
+        "vessel": "UNKNOWN column 4: 50"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "06:30",
+            "port": "KVT"
+          },
+          {
+            "arr": "11:00",
+            "dep": "11:30",
+            "port": "AMN"
+          },
+          {
+            "arr": "12:00",
+            "dep": null,
+            "port": "KDT"
+          }
+        ],
+        "date": "2026-12-23",
+        "note": "Printed \"0600-0630/1100-1130/1200-1230/1500\": more times than ports; 12:30 and 15:00 not used.",
+        "status": "scheduled",
+        "vessel": "UNKNOWN column 5: 50"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "06:30",
+            "port": "AND"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KLP"
+          },
+          {
+            "arr": "15:00",
+            "dep": null,
+            "port": "KVT"
+          }
+        ],
+        "date": "2026-12-24",
+        "note": "Fewer times than ports printed (\"0600-0630/1500\"); only the first departure and last arrival are placed.",
+        "status": "scheduled",
+        "vessel": "HSC Valiyapani"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "06:30",
+            "port": "AND"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KLT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "CHT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "AMN"
+          },
+          {
+            "arr": "15:00",
+            "dep": null,
+            "port": "KVT"
+          }
+        ],
+        "date": "2026-12-24",
+        "note": "Fewer times than ports printed (\"0600-0630/1100-1130/1500\"); only the first departure and last arrival are placed.",
+        "status": "scheduled",
+        "vessel": "HSC Parali"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "06:30",
+            "port": "KVT"
+          },
+          {
+            "arr": "08:30",
+            "dep": "09:00",
+            "port": "AGT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "AMN"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "AGT"
+          },
+          {
+            "arr": "16:00",
+            "dep": null,
+            "port": "KVT"
+          }
+        ],
+        "date": "2026-12-24",
+        "note": "Four times printed for five ports (\"0600-0630/0830-0900/1230-1400//1600\"); 12:30-14:00 could not be placed.",
+        "status": "scheduled",
+        "vessel": "HSC Cheriyapani"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "06:30",
+            "port": "KVT"
+          },
+          {
+            "arr": "09:00",
+            "dep": "09:30",
+            "port": "KDT"
+          },
+          {
+            "arr": "12:00",
+            "dep": "12:30",
+            "port": "CHT"
+          },
+          {
+            "arr": "15:00",
+            "dep": null,
+            "port": "KVT"
+          }
+        ],
+        "date": "2026-12-24",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "UNKNOWN column 4: 50"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "06:30",
+            "port": "KDT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KLT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "AGT"
+          },
+          {
+            "arr": "14:00",
+            "dep": null,
+            "port": "KVT"
+          }
+        ],
+        "date": "2026-12-24",
+        "note": "Fewer times than ports printed (\"0600-0630/1100-1130/1400\"); only the first departure and last arrival are placed.",
+        "status": "scheduled",
+        "vessel": "UNKNOWN column 5: 50"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "06:30",
+            "port": "KVT"
+          },
+          {
+            "arr": "15:00",
+            "dep": null,
+            "port": "MCY"
+          }
+        ],
+        "date": "2026-12-25",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "HSC Valiyapani"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "06:30",
+            "port": "KVT"
+          },
+          {
+            "arr": "08:30",
+            "dep": "09:00",
+            "port": "AGT"
+          },
+          {
+            "arr": "12:00",
+            "dep": "12:30",
+            "port": "AMN"
+          },
+          {
+            "arr": "13:00",
+            "dep": "13:30",
+            "port": "AGT"
+          },
+          {
+            "arr": "15:00",
+            "dep": null,
+            "port": "KVT"
+          }
+        ],
+        "date": "2026-12-25",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "HSC Parali"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "06:30",
+            "port": "KVT"
+          },
+          {
+            "arr": "10:00",
+            "dep": "10:30",
+            "port": "AND"
+          },
+          {
+            "arr": "15:00",
+            "dep": null,
+            "port": "KVT"
+          }
+        ],
+        "date": "2026-12-25",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "HSC Cheriyapani"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "06:30",
+            "port": "KVT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "AMN"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KLT"
+          },
+          {
+            "arr": "15:00",
+            "dep": null,
+            "port": "KVT"
+          }
+        ],
+        "date": "2026-12-25",
+        "note": "Fewer times than ports printed (\"0600-0630/1100-1130/1500\"); only the first departure and last arrival are placed.",
+        "status": "scheduled",
+        "vessel": "UNKNOWN column 4: 50"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "06:30",
+            "port": "KVT"
+          },
+          {
+            "arr": "09:00",
+            "dep": "09:30",
+            "port": "KDT"
+          },
+          {
+            "arr": "12:00",
+            "dep": "12:30",
+            "port": "KLT"
+          },
+          {
+            "arr": "15:00",
+            "dep": null,
+            "port": "KVT"
+          }
+        ],
+        "date": "2026-12-25",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "UNKNOWN column 5: 50"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "06:30",
+            "port": "MCY"
+          },
+          {
+            "arr": "15:00",
+            "dep": null,
+            "port": "KVT"
+          }
+        ],
+        "date": "2026-12-26",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "HSC Valiyapani"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "06:30",
+            "port": "KVT"
+          },
+          {
+            "arr": "08:30",
+            "dep": "09:00",
+            "port": "AGT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KDT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "AGT"
+          },
+          {
+            "arr": "16:00",
+            "dep": null,
+            "port": "KVT"
+          }
+        ],
+        "date": "2026-12-26",
+        "note": "Four times printed for five ports (\"0600-0630/0830-0900/1230-1400//1600\"); 12:30-14:00 could not be placed.",
+        "status": "scheduled",
+        "vessel": "HSC Parali"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "06:30",
+            "port": "KVT"
+          },
+          {
+            "arr": "08:30",
+            "dep": "09:00",
+            "port": "KLP"
+          },
+          {
+            "arr": "16:00",
+            "dep": null,
+            "port": "KVT"
+          }
+        ],
+        "date": "2026-12-26",
+        "note": "Printed \"0830-0900//1600\", read as 08:30-09:00 then 16:00.",
+        "status": "scheduled",
+        "vessel": "HSC Cheriyapani"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "06:30",
+            "port": "KVT"
+          },
+          {
+            "arr": "09:00",
+            "dep": "09:30",
+            "port": "KLT"
+          },
+          {
+            "arr": "12:00",
+            "dep": "12:30",
+            "port": "CHT"
+          },
+          {
+            "arr": "15:00",
+            "dep": null,
+            "port": "KVT"
+          }
+        ],
+        "date": "2026-12-26",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "UNKNOWN column 4: 50"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "12:30",
+            "port": "KVT"
+          },
+          {
+            "arr": "14:00",
+            "dep": "14:30",
+            "port": "AND"
+          },
+          {
+            "arr": "15:00",
+            "dep": null,
+            "port": "KVT"
+          }
+        ],
+        "date": "2026-12-26",
+        "note": "Printed \"1200--1230/1400-1430-/1500\", read as 12:00-12:30, 14:00-14:30, 15:00.",
+        "status": "scheduled",
+        "vessel": "UNKNOWN column 5: 50"
+      }
+    ],
+    "vessels_covered": [
+      "HSC Valiyapani",
+      "HSC Parali",
+      "HSC Cheriyapani",
+      "HSC Blue Marlin",
+      "HSC Black Marlin",
+      "HSC Skip Jack"
+    ]
+  },
+  "result": {
+    "bookings": [],
+    "changes": [],
+    "coverage_from": "2026-12-22",
+    "coverage_to": "2026-12-26",
+    "kind": "full_schedule",
+    "movements": [],
+    "summary": "Revised HSC schedule for 22 to 26 Dec 2026 (the PDF heading says to 31 Dec, but the title and grid end on 26 Dec).",
+    "vessel_days": [
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-22",
+        "note": "Cell shows only KOCHI, no sailing.",
+        "status": "scheduled",
+        "vessel": "VALIYAPANI"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-22",
+        "note": "Cell shows only KOCHI, no sailing.",
+        "status": "scheduled",
+        "vessel": "PARALI"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "06:30",
+            "port": "KVT"
+          },
+          {
+            "arr": "08:30",
+            "dep": "09:00",
+            "port": "AGT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KVT"
+          }
+        ],
+        "date": "2026-12-22",
+        "note": "Printed \"0600-0630/0830-0900/1330/1500\": two times after Agatti for one port, so the final arrival is left out.",
+        "status": "scheduled",
+        "vessel": "CHERIYAPANI"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "06:30",
+            "port": "KVT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KLT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "CHT"
+          },
+          {
+            "arr": "15:00",
+            "dep": null,
+            "port": "KVT"
+          }
+        ],
+        "date": "2026-12-22",
+        "note": "Fewer times than ports printed (\"0600-0630/1100-1130/1500\"); only the first departure and last arrival are placed.",
+        "status": "scheduled",
+        "vessel": "?UNKNOWN column 4: 50"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "06:30",
+            "port": "KVT"
+          },
+          {
+            "arr": "11:00",
+            "dep": "11:30",
+            "port": "KLP"
+          },
+          {
+            "arr": "14:00",
+            "dep": null,
+            "port": "KVT"
+          }
+        ],
+        "date": "2026-12-22",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "?UNKNOWN column 5: 50"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "06:30",
+            "port": "KOCHI"
+          },
+          {
+            "arr": "15:00",
+            "dep": null,
+            "port": "AND"
+          }
+        ],
+        "date": "2026-12-23",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "VALIYAPANI"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "06:30",
+            "port": "KOCHI"
+          },
+          {
+            "arr": "17:00",
+            "dep": null,
+            "port": "AND"
+          }
+        ],
+        "date": "2026-12-23",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "PARALI"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "06:30",
+            "port": "KVT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KDT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "CHT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KLT"
+          },
+          {
+            "arr": "15:00",
+            "dep": null,
+            "port": "KVT"
+          }
+        ],
+        "date": "2026-12-23",
+        "note": "Fewer times than ports printed (\"0600-0630/1100-1130/1500\"); only the first departure and last arrival are placed.",
+        "status": "scheduled",
+        "vessel": "CHERIYAPANI"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "06:30",
+            "port": "KVT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "AGT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KVT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "AGT"
+          },
+          {
+            "arr": "15:00",
+            "dep": null,
+            "port": "KVT"
+          }
+        ],
+        "date": "2026-12-23",
+        "note": "Fewer times than ports printed (\"0600-0630/1100-1130/1500\"); only the first departure and last arrival are placed.",
+        "status": "scheduled",
+        "vessel": "?UNKNOWN column 4: 50"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "06:30",
+            "port": "KVT"
+          },
+          {
+            "arr": "11:00",
+            "dep": "11:30",
+            "port": "AMN"
+          },
+          {
+            "arr": "12:00",
+            "dep": null,
+            "port": "KDT"
+          }
+        ],
+        "date": "2026-12-23",
+        "note": "Printed \"0600-0630/1100-1130/1200-1230/1500\": more times than ports; 12:30 and 15:00 not used.",
+        "status": "scheduled",
+        "vessel": "?UNKNOWN column 5: 50"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "06:30",
+            "port": "AND"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KLP"
+          },
+          {
+            "arr": "15:00",
+            "dep": null,
+            "port": "KVT"
+          }
+        ],
+        "date": "2026-12-24",
+        "note": "Fewer times than ports printed (\"0600-0630/1500\"); only the first departure and last arrival are placed.",
+        "status": "scheduled",
+        "vessel": "VALIYAPANI"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "06:30",
+            "port": "AND"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KLT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "CHT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "AMN"
+          },
+          {
+            "arr": "15:00",
+            "dep": null,
+            "port": "KVT"
+          }
+        ],
+        "date": "2026-12-24",
+        "note": "Fewer times than ports printed (\"0600-0630/1100-1130/1500\"); only the first departure and last arrival are placed.",
+        "status": "scheduled",
+        "vessel": "PARALI"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "06:30",
+            "port": "KVT"
+          },
+          {
+            "arr": "08:30",
+            "dep": "09:00",
+            "port": "AGT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "AMN"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "AGT"
+          },
+          {
+            "arr": "16:00",
+            "dep": null,
+            "port": "KVT"
+          }
+        ],
+        "date": "2026-12-24",
+        "note": "Four times printed for five ports (\"0600-0630/0830-0900/1230-1400//1600\"); 12:30-14:00 could not be placed.",
+        "status": "scheduled",
+        "vessel": "CHERIYAPANI"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "06:30",
+            "port": "KVT"
+          },
+          {
+            "arr": "09:00",
+            "dep": "09:30",
+            "port": "KDT"
+          },
+          {
+            "arr": "12:00",
+            "dep": "12:30",
+            "port": "CHT"
+          },
+          {
+            "arr": "15:00",
+            "dep": null,
+            "port": "KVT"
+          }
+        ],
+        "date": "2026-12-24",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "?UNKNOWN column 4: 50"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "06:30",
+            "port": "KDT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KLT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "AGT"
+          },
+          {
+            "arr": "14:00",
+            "dep": null,
+            "port": "KVT"
+          }
+        ],
+        "date": "2026-12-24",
+        "note": "Fewer times than ports printed (\"0600-0630/1100-1130/1400\"); only the first departure and last arrival are placed.",
+        "status": "scheduled",
+        "vessel": "?UNKNOWN column 5: 50"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "06:30",
+            "port": "KVT"
+          },
+          {
+            "arr": "15:00",
+            "dep": null,
+            "port": "MCY"
+          }
+        ],
+        "date": "2026-12-25",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "VALIYAPANI"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "06:30",
+            "port": "KVT"
+          },
+          {
+            "arr": "08:30",
+            "dep": "09:00",
+            "port": "AGT"
+          },
+          {
+            "arr": "12:00",
+            "dep": "12:30",
+            "port": "AMN"
+          },
+          {
+            "arr": "13:00",
+            "dep": "13:30",
+            "port": "AGT"
+          },
+          {
+            "arr": "15:00",
+            "dep": null,
+            "port": "KVT"
+          }
+        ],
+        "date": "2026-12-25",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "PARALI"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "06:30",
+            "port": "KVT"
+          },
+          {
+            "arr": "10:00",
+            "dep": "10:30",
+            "port": "AND"
+          },
+          {
+            "arr": "15:00",
+            "dep": null,
+            "port": "KVT"
+          }
+        ],
+        "date": "2026-12-25",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "CHERIYAPANI"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "06:30",
+            "port": "KVT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "AMN"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KLT"
+          },
+          {
+            "arr": "15:00",
+            "dep": null,
+            "port": "KVT"
+          }
+        ],
+        "date": "2026-12-25",
+        "note": "Fewer times than ports printed (\"0600-0630/1100-1130/1500\"); only the first departure and last arrival are placed.",
+        "status": "scheduled",
+        "vessel": "?UNKNOWN column 4: 50"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "06:30",
+            "port": "KVT"
+          },
+          {
+            "arr": "09:00",
+            "dep": "09:30",
+            "port": "KDT"
+          },
+          {
+            "arr": "12:00",
+            "dep": "12:30",
+            "port": "KLT"
+          },
+          {
+            "arr": "15:00",
+            "dep": null,
+            "port": "KVT"
+          }
+        ],
+        "date": "2026-12-25",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "?UNKNOWN column 5: 50"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "06:30",
+            "port": "MCY"
+          },
+          {
+            "arr": "15:00",
+            "dep": null,
+            "port": "KVT"
+          }
+        ],
+        "date": "2026-12-26",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "VALIYAPANI"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "06:30",
+            "port": "KVT"
+          },
+          {
+            "arr": "08:30",
+            "dep": "09:00",
+            "port": "AGT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KDT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "AGT"
+          },
+          {
+            "arr": "16:00",
+            "dep": null,
+            "port": "KVT"
+          }
+        ],
+        "date": "2026-12-26",
+        "note": "Four times printed for five ports (\"0600-0630/0830-0900/1230-1400//1600\"); 12:30-14:00 could not be placed.",
+        "status": "scheduled",
+        "vessel": "PARALI"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "06:30",
+            "port": "KVT"
+          },
+          {
+            "arr": "08:30",
+            "dep": "09:00",
+            "port": "KLP"
+          },
+          {
+            "arr": "16:00",
+            "dep": null,
+            "port": "KVT"
+          }
+        ],
+        "date": "2026-12-26",
+        "note": "Printed \"0830-0900//1600\", read as 08:30-09:00 then 16:00.",
+        "status": "scheduled",
+        "vessel": "CHERIYAPANI"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "06:30",
+            "port": "KVT"
+          },
+          {
+            "arr": "09:00",
+            "dep": "09:30",
+            "port": "KLT"
+          },
+          {
+            "arr": "12:00",
+            "dep": "12:30",
+            "port": "CHT"
+          },
+          {
+            "arr": "15:00",
+            "dep": null,
+            "port": "KVT"
+          }
+        ],
+        "date": "2026-12-26",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "?UNKNOWN column 4: 50"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "12:30",
+            "port": "KVT"
+          },
+          {
+            "arr": "14:00",
+            "dep": "14:30",
+            "port": "AND"
+          },
+          {
+            "arr": "15:00",
+            "dep": null,
+            "port": "KVT"
+          }
+        ],
+        "date": "2026-12-26",
+        "note": "Printed \"1200--1230/1400-1430-/1500\", read as 12:00-12:30, 14:00-14:30, 15:00.",
+        "status": "scheduled",
+        "vessel": "?UNKNOWN column 5: 50"
+      }
+    ],
+    "vessels_covered": [
+      "VALIYAPANI",
+      "PARALI",
+      "CHERIYAPANI",
+      "BLUE_MARLIN",
+      "BLACK_MARLIN",
+      "SKIP_JACK"
+    ]
+  },
+  "source_ref": "irctc:923150050778178557:v1",
+  "status": "ok"
+}

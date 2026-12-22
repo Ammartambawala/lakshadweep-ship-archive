@@ -1,0 +1,277 @@
+{
+  "extracted_at": "2026-12-22T17:53:37Z",
+  "model": "claude-opus-5-6",
+  "problems": [],
+  "prompt_version": "2026-12-21.1",
+  "published_at": "2026-12-22T16:35:33",
+  "raw_output": {
+    "bookings": [
+      {
+        "notes": "ETD Kavaratti 06:30",
+        "opens_at": "2026-12-22T17:15",
+        "quota": "general",
+        "route": "KVT-AGT-KVT",
+        "service_date": "2026-12-23",
+        "vessel": "HSC Black Marlin"
+      },
+      {
+        "notes": "ETD Kavaratti 12:00",
+        "opens_at": "2026-12-22T17:30",
+        "quota": "general",
+        "route": "KVT-AGT-KVT",
+        "service_date": "2026-12-23",
+        "vessel": "HSC Black Marlin"
+      },
+      {
+        "notes": null,
+        "opens_at": "2026-12-22T17:45",
+        "quota": "general",
+        "route": "KVT-KDT-CHT-KLT-KVT",
+        "service_date": "2026-12-23",
+        "vessel": "HSC Cheriyapani"
+      },
+      {
+        "notes": null,
+        "opens_at": "2026-12-22T18:00",
+        "quota": "general",
+        "route": "KVT-AMN-KDT",
+        "service_date": "2026-12-23",
+        "vessel": "HSC Blue Marlin"
+      }
+    ],
+    "changes": [],
+    "coverage_from": null,
+    "coverage_to": null,
+    "kind": "booking_notice",
+    "movements": [],
+    "summary": "Booking times on 22 Dec for the HSC Black Marlin, Cheriyapani and Blue Marlin sailings of 23 Dec.",
+    "vessel_days": [
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "06:30",
+            "port": "KVT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "AGT"
+          },
+          {
+            "arr": null,
+            "dep": "12:00",
+            "port": "KVT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "AGT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KVT"
+          }
+        ],
+        "date": "2026-12-23",
+        "note": "Two round trips, leaving Kavaratti at 06:30 and 12:00.",
+        "status": "scheduled",
+        "vessel": "HSC Black Marlin"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KVT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KDT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "CHT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KLT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KVT"
+          }
+        ],
+        "date": "2026-12-23",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "HSC Cheriyapani"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KVT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "AMN"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KDT"
+          }
+        ],
+        "date": "2026-12-23",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "HSC Blue Marlin"
+      }
+    ],
+    "vessels_covered": []
+  },
+  "result": {
+    "bookings": [
+      {
+        "notes": "ETD Kavaratti 06:30",
+        "opens_at": "2026-12-22T17:15",
+        "quota": "general",
+        "route": "KVT-AGT-KVT",
+        "service_date": "2026-12-23",
+        "vessel": "BLACK_MARLIN"
+      },
+      {
+        "notes": "ETD Kavaratti 12:00",
+        "opens_at": "2026-12-22T17:30",
+        "quota": "general",
+        "route": "KVT-AGT-KVT",
+        "service_date": "2026-12-23",
+        "vessel": "BLACK_MARLIN"
+      },
+      {
+        "notes": null,
+        "opens_at": "2026-12-22T17:45",
+        "quota": "general",
+        "route": "KVT-KDT-CHT-KLT-KVT",
+        "service_date": "2026-12-23",
+        "vessel": "CHERIYAPANI"
+      },
+      {
+        "notes": null,
+        "opens_at": "2026-12-22T18:00",
+        "quota": "general",
+        "route": "KVT-AMN-KDT",
+        "service_date": "2026-12-23",
+        "vessel": "BLUE_MARLIN"
+      }
+    ],
+    "changes": [],
+    "coverage_from": null,
+    "coverage_to": null,
+    "kind": "booking_notice",
+    "movements": [],
+    "summary": "Booking times on 22 Dec for the HSC Black Marlin, Cheriyapani and Blue Marlin sailings of 23 Dec.",
+    "vessel_days": [
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "06:30",
+            "port": "KVT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "AGT"
+          },
+          {
+            "arr": null,
+            "dep": "12:00",
+            "port": "KVT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "AGT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KVT"
+          }
+        ],
+        "date": "2026-12-23",
+        "note": "Two round trips, leaving Kavaratti at 06:30 and 12:00.",
+        "status": "scheduled",
+        "vessel": "BLACK_MARLIN"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KVT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KDT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "CHT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KLT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KVT"
+          }
+        ],
+        "date": "2026-12-23",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "CHERIYAPANI"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KVT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "AMN"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KDT"
+          }
+        ],
+        "date": "2026-12-23",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "BLUE_MARLIN"
+      }
+    ],
+    "vessels_covered": []
+  },
+  "source_ref": "irctc:923168199410320307:v1",
+  "status": "ok"
+}
