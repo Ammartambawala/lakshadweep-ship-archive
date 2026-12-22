@@ -7,6 +7,7 @@ import sqlite3
 
 import pytest
 
+from extractor import build_db
 from extractor.validate import norm_time, validate
 from tests import gold_db
 
@@ -57,9 +58,38 @@ def test_validate_drops_unknown_ports_but_keeps_rest():
     assert any("Atlantis" in p for p in problems)
 
 
-def test_unlabelled_columns_named_from_booking_notices(db):
-    rows = dict(db.execute("SELECT column_header, vessel FROM vessel_resolution").fetchall())
+def test_unlabelled_columns_named_day_by_day(db):
+    rows = dict(db.execute("SELECT column_header, vessel FROM vessel_resolution WHERE date='2026-12-22'").fetchall())
     assert rows == {"UNKNOWN column 4: 50": "BLACK_MARLIN", "UNKNOWN column 5: 50": "SKIP_JACK"}
+    # No other source names a vessel for the later days, so neither does the database.
+    assert one(db, "SELECT count(vessel) FROM vessel_resolution WHERE date > '2026-12-22'") == (0,)
+
+
+def test_unconfirmed_hsc_sailings_are_kept(db):
+    trips = db.execute("SELECT t.vessel, v.type, t.status FROM trip t JOIN vessel v ON v.code = t.vessel "
+                       "WHERE t.service_date='2026-12-24' AND t.vessel LIKE 'UNCONFIRMED%' ORDER BY 1").fetchall()
+    assert trips == [("UNCONFIRMED_HSC_COL4", "hsc", "scheduled"), ("UNCONFIRMED_HSC_COL5", "hsc", "scheduled")]
+
+
+def _vd(vessel, date, *ports):
+    return {"vessel": vessel, "date": date, "status": "scheduled", "note": None,
+            "calls": [{"port": p, "arr": None, "dep": None} for p in ports]}
+
+
+def test_one_column_can_hold_different_vessels():
+    c4, c5 = "?UNKNOWN column 4: 50", "?UNKNOWN column 5: 50"
+    schedule = empty(kind="full_schedule", vessel_days=[
+        _vd("PARALI", "2026-12-22", "KOCHI", "AND"),
+        _vd(c5, "2026-12-22", "KVT", "KLP", "KVT"), _vd(c5, "2026-12-23", "KVT", "AMN", "KDT"),
+        _vd(c4, "2026-12-24", "KVT", "AGT", "KVT"), _vd(c5, "2026-12-24", "KVT", "AGT", "KVT")])
+    notice = empty(vessel_days=[
+        _vd("SKIP_JACK", "2026-12-22", "KVT", "KLP", "KVT"), _vd("BLUE_MARLIN", "2026-12-23", "KVT", "AMN", "KDT"),
+        _vd("BLACK_MARLIN", "2026-12-24", "KVT", "AGT", "KVT")])
+    build_db.resolve_unknown_vessels([build_db.Obs("a", "", "irctc", "full_schedule", schedule),
+                                      build_db.Obs("b", "", "irctc", "booking_notice", notice)])
+    # On the 24th both nameless columns print the same route, so neither can be named.
+    assert [vd["vessel"] for vd in schedule["vessel_days"][1:]] == [
+        "SKIP_JACK", "BLUE_MARLIN", "UNCONFIRMED_HSC_COL4", "UNCONFIRMED_HSC_COL5"]
 
 
 def test_hsc_day_trip_and_od_pairs(db):
@@ -97,8 +127,8 @@ def test_movements_fill_actual_times(db):
     assert row == ("2026-12-22T12:41", 11, "2026-12-22T13:20", 20)
 
 
-def test_nothing_needs_review(db):
-    assert db.execute("SELECT * FROM needs_review").fetchall() == []
+def test_only_unnamed_columns_need_review(db):
+    assert db.execute("SELECT DISTINCT what FROM needs_review").fetchall() == [("unnamed column",)]
 
 
 def test_report_later_than_its_post_is_ignored(db):

@@ -29,8 +29,9 @@ from __future__ import annotations
 import argparse
 import json
 import logging
+import re
 import sqlite3
-from collections import defaultdict
+from collections import Counter, defaultdict
 from dataclasses import dataclass, field
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -93,13 +94,35 @@ def route_key(calls) -> str:
     return "-".join(c["port"] for c in calls)
 
 
+UNCONFIRMED_RE = re.compile(r"^UNCONFIRMED_(HSC)_COL(\d+)$")
+
+
+def any_vessel_type(code: str) -> str | None:
+    """vessel_type, also for the placeholder codes of unconfirmed HSCs."""
+    m = UNCONFIRMED_RE.match(code)
+    return m.group(1).lower() if m else vessel_type(code)
+
+
+def unconfirmed_name(code: str) -> str:
+    return f"HSC not confirmed (schedule column {UNCONFIRMED_RE.match(code).group(2)})"
+
+
+def _add_note(vd: dict, text: str):
+    vd["note"] = f"{vd.get('note') or ''} [{text}]".strip()
+
+
 def resolve_unknown_vessels(obs: list[Obs]) -> list[dict]:
     """Name unlabelled schedule columns by matching their routes to other sources.
 
     Some PDFs lose a column header (it prints as "50"). If another source names
-    the vessel sailing exactly that route on the same date (a booking notice, a
-    daily programme), and that holds for one vessel only, the column gets that
-    vessel. Returns a log of decisions.
+    one vessel, and only one, sailing exactly that route on the same date (a
+    booking notice, a daily programme), the sailing gets that vessel.
+
+    HSC columns are matched day by day, because one column can hold different
+    craft on different days. A sailing no other source names is kept under a
+    placeholder code (UNCONFIRMED_HSC_COL5) instead of a guess. Ships sail for
+    days on end, so a ship column is matched as a whole. Returns a log of
+    decisions, one per HSC sailing or ship column.
     """
     known: dict[tuple[str, str], set[str]] = defaultdict(set)  # (date, route) -> vessels
     for o in obs:
@@ -117,27 +140,54 @@ def resolve_unknown_vessels(obs: list[Obs]) -> list[dict]:
     decisions = []
     for o in obs:
         vds = o.result.get("vessel_days", [])
-        placeholders = sorted({vd["vessel"] for vd in vds if vd["vessel"].startswith("?")})
+        unnamed = [vd for vd in vds if vd["vessel"].startswith("?")]
+        if not unnamed:
+            continue
         named = {vd["vessel"] for vd in vds if not vd["vessel"].startswith("?")}
-        for ph in placeholders:
-            votes: dict[str, int] = defaultdict(int)
-            for vd in vds:
-                if vd["vessel"] == ph and vd["calls"]:
-                    for v in known.get((vd["date"], route_key(vd["calls"])), ()):
-                        if v not in named:
-                            votes[v] += 1
-            choice = None
-            if votes:
-                ranked = sorted(votes.items(), key=lambda kv: -kv[1])
-                if len(ranked) == 1 or ranked[0][1] > ranked[1][1]:
-                    choice = ranked[0][0]
-            decisions.append({"source_ref": o.ref, "column": ph[1:], "vessel": choice, "votes": dict(votes)})
-            if choice:
-                named.add(choice)
-                for vd in vds:
-                    if vd["vessel"] == ph:
-                        vd["vessel"] = choice
-                        vd["note"] = ((vd.get("note") or "") + f" [vessel inferred from other sources for column '{ph[1:]}']").strip()
+        if {vessel_type(v) for v in named} == {"hsc"}:
+            decisions += _resolve_by_day(o, unnamed, named, known)
+        else:
+            decisions += _resolve_by_column(o, unnamed, named, known)
+    return decisions
+
+
+def _resolve_by_day(o: Obs, unnamed: list[dict], named: set[str], known: dict) -> list[dict]:
+    decisions = []
+    same_route = Counter((vd["date"], route_key(vd["calls"])) for vd in unnamed)
+    candidates = [known.get((vd["date"], route_key(vd["calls"])), set()) - named for vd in unnamed]
+    for vd, cands in zip(unnamed, candidates):
+        header, route = vd["vessel"][1:], route_key(vd["calls"])
+        # Two unnamed columns with the same route on one day cannot be told apart.
+        choice = next(iter(cands)) if len(cands) == 1 and same_route[(vd["date"], route)] == 1 else None
+        if choice:
+            vd["vessel"] = choice
+            _add_note(vd, f"vessel inferred from other sources for column '{header}'")
+        else:
+            m = re.search(r"column (\d+)", header, re.I)
+            vd["vessel"] = f"UNCONFIRMED_HSC_COL{m.group(1) if m else 0}"
+            _add_note(vd, f"vessel not confirmed: the schedule prints no name for column '{header}'")
+        if vd["calls"]:
+            decisions.append({"source_ref": o.ref, "column": header, "date": vd["date"], "route": route,
+                              "vessel": choice, "votes": {v: 1 for v in sorted(cands)}})
+    return decisions
+
+
+def _resolve_by_column(o: Obs, unnamed: list[dict], named: set[str], known: dict) -> list[dict]:
+    decisions = []
+    taken = set(named)
+    for ph in sorted({vd["vessel"] for vd in unnamed}):
+        column = [vd for vd in unnamed if vd["vessel"] == ph]
+        votes = Counter(v for vd in column if vd["calls"]
+                        for v in known.get((vd["date"], route_key(vd["calls"])), ()) if v not in taken)
+        ranked = votes.most_common(2)
+        choice = ranked[0][0] if ranked and (len(ranked) == 1 or ranked[0][1] > ranked[1][1]) else None
+        decisions.append({"source_ref": o.ref, "column": ph[1:], "date": None, "route": None,
+                          "vessel": choice, "votes": dict(votes)})
+        if choice:
+            taken.add(choice)
+            for vd in column:
+                vd["vessel"] = choice
+                _add_note(vd, f"vessel inferred from other sources for column '{ph[1:]}'")
     return decisions
 
 
@@ -213,10 +263,10 @@ class Ledger:
 
         # A full schedule replaces what it covers.
         if r.get("kind") == "full_schedule" and r.get("coverage_from") and r.get("coverage_to"):
-            types = {vessel_type(v) for v, _d in listed if vessel_type(v)}
+            types = {any_vessel_type(v) for v, _d in listed if any_vessel_type(v)}
             for (v, d), cell in list(self.cells.items()):
                 if (
-                    vessel_type(v) in types
+                    any_vessel_type(v) in types
                     and r["coverage_from"] <= d <= r["coverage_to"]
                     and (v, d) not in listed
                     and cell.status in SAILING
@@ -325,7 +375,7 @@ def build_trips(ledger: Ledger) -> list[dict]:
     trips = []
     for vessel, cells in by_vessel.items():
         cells.sort(key=lambda c: c.date)
-        if vessel_type(vessel) == "hsc":
+        if any_vessel_type(vessel) == "hsc":
             # HSCs run day trips: each vessel-day is one trip.
             for cell in cells:
                 calls = _cell_calls(cell)
@@ -504,7 +554,7 @@ CREATE TABLE od_connection (service_date TEXT, origin TEXT, destination TEXT, ve
   dep_at TEXT, arr_at TEXT, duration_min INTEGER, n_stops INTEGER, status TEXT, first_published_at TEXT,
   last_changed_at TEXT, n_updates INTEGER, booking_opens_at TEXT, booking_notice_at TEXT,
   actual_dep_at TEXT, actual_arr_at TEXT, dep_delay_min INTEGER, arr_delay_min INTEGER);
-CREATE TABLE vessel_resolution (source_ref TEXT, column_header TEXT, vessel TEXT, votes TEXT);
+CREATE TABLE vessel_resolution (source_ref TEXT, column_header TEXT, date TEXT, route TEXT, vessel TEXT, votes TEXT);
 
 CREATE INDEX od_lookup ON od_connection (origin, destination, service_date);
 CREATE INDEX od_date ON od_connection (service_date);
@@ -512,7 +562,7 @@ CREATE INDEX change_vd ON change_log (vessel, date);
 
 CREATE VIEW needs_review AS
   SELECT 'extraction' AS what, source_ref AS ref, problems AS detail FROM extraction WHERE status != 'ok'
-  UNION ALL SELECT 'unnamed column', source_ref, column_header FROM vessel_resolution WHERE vessel IS NULL
+  UNION ALL SELECT 'unnamed column', source_ref, column_header || IFNULL(' ' || date || ' ' || route, '') FROM vessel_resolution WHERE vessel IS NULL
   UNION ALL SELECT 'booking not matched', source_ref, vessel || ' ' || IFNULL(service_date, '?') || ' ' || IFNULL(route, '')
     FROM booking WHERE trip_id IS NULL;
 """
@@ -538,6 +588,9 @@ def build(out: Path) -> dict:
     db.executescript(SCHEMA)
     db.executemany("INSERT INTO port VALUES (?,?,?)", [(c, n, int(m)) for c, (n, m, _a) in PORTS.items()])
     db.executemany("INSERT INTO vessel VALUES (?,?,?)", [(c, n, t) for c, (n, t, _a) in VESSELS.items()])
+    db.executemany("INSERT INTO vessel VALUES (?,?,?)",
+                   [(v, unconfirmed_name(v), any_vessel_type(v))
+                    for v in sorted({v for v, _d in ledger.cells if UNCONFIRMED_RE.match(v)})])
 
     # Layer 1
     refs = {e["source_ref"] for e in extraction_rows}
@@ -579,8 +632,8 @@ def build(out: Path) -> dict:
         [(m["source_ref"], m["published_at"], m["vessel"], m["port"], m["event"], m["at"], m["trip_id"], m["call_seq"])
          for m in movement_rows],
     )
-    db.executemany("INSERT INTO vessel_resolution VALUES (?,?,?,?)",
-                   [(d["source_ref"], d["column"], d["vessel"], json.dumps(d["votes"])) for d in decisions])
+    db.executemany("INSERT INTO vessel_resolution VALUES (?,?,?,?,?,?)",
+                   [(d["source_ref"], d["column"], d["date"], d["route"], d["vessel"], json.dumps(d["votes"])) for d in decisions])
 
     # Layer 3
     for cell in ledger.cells.values():
