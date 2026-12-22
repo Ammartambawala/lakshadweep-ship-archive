@@ -316,5 +316,45 @@
     "title": "TICKET BOOKING TIME OF HSC’s on 23.12.2026",
     "type": "ALERTS",
     "versions": 1
+  },
+  "923184524933333247": {
+    "dir": "2026-12/923184524933333247",
+    "first_seen_at": "2026-12-22T17:39:48Z",
+    "id": "923184524933333247",
+    "last_changed_at": "2026-12-22T17:39:48Z",
+    "last_hash": "4929d9b6f30588e2290e564d70a01c5bc8d218c09093afc6bdab0ec76001d4dc",
+    "title": "Balance Tickets for Ship MV Lagoons EX- Kochi on 23.12.2026",
+    "type": "ALERTS",
+    "versions": 1
+  },
+  "923223155035210993": {
+    "dir": "2026-12/923223155035210993",
+    "first_seen_at": "2026-12-22T17:39:48Z",
+    "id": "923223155035210993",
+    "last_changed_at": "2026-12-22T17:39:48Z",
+    "last_hash": "0190cfc88d209b35924509b25b950a059087360afc893ae7401d52581b532cd3",
+    "title": "Additional Schedule HSC Skip Jack on 23.12.2026",
+    "type": "ALERTS",
+    "versions": 1
+  },
+  "923249119253366292": {
+    "dir": "2026-12/923249119253366292",
+    "first_seen_at": "2026-12-22T17:39:48Z",
+    "id": "923249119253366292",
+    "last_changed_at": "2026-12-22T17:39:48Z",
+    "last_hash": "bbe0f1880f538b13fd65b05ee4c56308186c1fc025a01c8133139a74c1164fb1",
+    "title": "INFORMATION",
+    "type": "ALERTS",
+    "versions": 1
+  },
+  "923265268871465978": {
+    "dir": "2026-12/923265268871465978",
+    "first_seen_at": "2026-12-22T17:39:48Z",
+    "id": "923265268871465978",
+    "last_changed_at": "2026-12-22T17:39:48Z",
+    "last_hash": "f1b7e8cd2f60389d07bf2a9c5cd3b3a0aa25ebaf82c9b55fdf397db2975bc710",
+    "title": "Ticket booking information",
+    "type": "ALERTS",
+    "versions": 1
   }
 }
