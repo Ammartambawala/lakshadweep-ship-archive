@@ -9,6 +9,7 @@ A scheduled Claude task runs this once a day (see README):
 prepare picks every IRCTC alert version not yet extracted and up to
 --telegram-limit relevant Telegram posts, newest first (so new posts are always
 covered and the history backlog shrinks from the recent end), in batches of 25.
+Posts before TELEGRAM_FROM are kept in the raw archive but never extracted.
 
 Outputs (committed to git, so nothing is extracted twice):
   data/extracted/irctc/<item id>/v<N>.json             one file per alert version
@@ -32,6 +33,7 @@ OUT = DATA / "extracted"
 WORK = ROOT / "work"
 TELEGRAM_BATCH = 25
 CHANNEL = "lakport"
+TELEGRAM_FROM = "2025-01-01"  # IST date; older posts are out of scope (Ammar, 2026-12-21)
 
 
 def irctc_out_path(item_id: str, version: int) -> Path:
@@ -81,7 +83,8 @@ def prepare(work: Path, telegram_limit: int, irctc_limit: int | None, reextract:
                       "published_at": v.published_at, "source_ref": v.ref})
 
     done = telegram_done(reextract)
-    pending = [p for p in sources.telegram_posts(CHANNEL) if p["id"] not in done and sources.telegram_relevant(p["text"])]
+    pending = [p for p in sources.telegram_posts(CHANNEL) if p["id"] not in done and p["posted_ist"] >= TELEGRAM_FROM
+               and sources.telegram_relevant(p["text"])]
     backlog = len(pending)
     chosen = sorted(pending, key=lambda p: -p["id"])[:telegram_limit]
     chosen.sort(key=lambda p: p["id"])
