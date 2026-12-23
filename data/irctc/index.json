@@ -335,6 +335,7 @@
     "id": "923223155035210993",
     "last_changed_at": "2026-12-22T17:39:48Z",
     "last_hash": "0190cfc88d209b35924509b25b950a059087360afc893ae7401d52581b532cd3",
+    "removed_at": "2026-12-23T10:49:49Z",
     "title": "Additional Schedule HSC Skip Jack on 23.12.2026",
     "type": "ALERTS",
     "versions": 1
@@ -356,6 +357,16 @@
     "last_changed_at": "2026-12-22T17:39:48Z",
     "last_hash": "f1b7e8cd2f60389d07bf2a9c5cd3b3a0aa25ebaf82c9b55fdf397db2975bc710",
     "title": "Ticket booking information",
+    "type": "ALERTS",
+    "versions": 1
+  },
+  "923478228601933691": {
+    "dir": "2026-12/923478228601933691",
+    "first_seen_at": "2026-12-23T10:49:49Z",
+    "id": "923478228601933691",
+    "last_changed_at": "2026-12-23T10:49:49Z",
+    "last_hash": "558f5d01fe84a80f4bda5c54c5d46dab7807172ba7461c04b3d2dd173d9130d4",
+    "title": "TICKET BOOKING TIME OF HSC’s on 24.12.2026",
     "type": "ALERTS",
     "versions": 1
   }
