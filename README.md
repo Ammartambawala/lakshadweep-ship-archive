@@ -69,7 +69,7 @@ Other tables: `trip` and `trip_call` (each voyage with all its stops), `vessel_d
    - Each statement about a vessel on a date is applied in publication order, and the newest wins. A schedule that lists ports without times keeps the times already known.
    - A new full schedule replaces what it covers: a sailing of the same kind of vessel (ship or HSC) inside its date range that it no longer lists becomes `dropped`.
    - Cancellations and delays change the status and keep the last known times. A postponement marks the old date and copies the sailing to the new one.
-   - Some PDFs lose a column header (the HSC schedule of 21 Dec prints "50" instead of the vessel name). The column is named when another announcement gives that vessel the same route on the same date, and only one vessel fits.
+   - Some PDFs lose a column header (the HSC schedule of 21 Dec prints "50" instead of the vessel name). Each sailing in such an HSC column is matched on its own: it gets a vessel when another announcement gives exactly one vessel the same route on the same date. Otherwise it stays in the tables with a placeholder vessel such as `UNCONFIRMED_HSC_COL5` (the number is the vessel column in the PDF) and is listed in `needs_review`. A nameless ship column is matched as a whole.
    - HSC sailings are day trips. Ship calls are chained into voyages that end at a mainland port or after a stay of more than 8 hours. Every pair of ports along a trip becomes an `od_connection` row.
    - Booking notices attach to the trip with the same vessel and date. Telegram movement reports attach to the nearest scheduled call within 18 hours.
 
