@@ -305,6 +305,7 @@
     "id": "923159992121715929",
     "last_changed_at": "2026-12-22T11:15:48Z",
     "last_hash": "48815539f7d770f74de06154f49658ebbb777eff7203c92507dfd1f178bf7970",
+    "removed_at": "2026-12-23T19:01:28Z",
     "title": "HSC Booking information on 22.12.2026",
     "type": "ALERTS",
     "versions": 1
@@ -315,6 +316,7 @@
     "id": "923168199410320307",
     "last_changed_at": "2026-12-22T11:15:48Z",
     "last_hash": "3e1f8f324ea50f4103b5880a9632c4c1df903bd5a8b09d74e28f6a2d3d9b5e27",
+    "removed_at": "2026-12-23T19:01:28Z",
     "title": "TICKET BOOKING TIME OF HSC’s on 23.12.2026",
     "type": "ALERTS",
     "versions": 1
@@ -325,6 +327,7 @@
     "id": "923184524933333247",
     "last_changed_at": "2026-12-22T17:39:48Z",
     "last_hash": "4929d9b6f30588e2290e564d70a01c5bc8d218c09093afc6bdab0ec76001d4dc",
+    "removed_at": "2026-12-23T19:01:28Z",
     "title": "Balance Tickets for Ship MV Lagoons EX- Kochi on 23.12.2026",
     "type": "ALERTS",
     "versions": 1
@@ -346,6 +349,7 @@
     "id": "923249119253366292",
     "last_changed_at": "2026-12-22T17:39:48Z",
     "last_hash": "bbe0f1880f538b13fd65b05ee4c56308186c1fc025a01c8133139a74c1164fb1",
+    "removed_at": "2026-12-23T19:01:28Z",
     "title": "INFORMATION",
     "type": "ALERTS",
     "versions": 1
