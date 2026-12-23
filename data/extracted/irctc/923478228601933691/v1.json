@@ -1,0 +1,405 @@
+{
+  "extracted_at": "2026-12-23T17:52:38Z",
+  "model": "claude-opus-5-6",
+  "problems": [],
+  "prompt_version": "2026-12-21.1",
+  "published_at": "2026-12-23T13:02:47",
+  "raw_output": {
+    "bookings": [
+      {
+        "notes": null,
+        "opens_at": "2026-12-23T16:00",
+        "quota": "general",
+        "route": "KVT-AGT-AMN-AGT-KVT",
+        "service_date": "2026-12-24",
+        "vessel": "HSC Cheriyapani"
+      },
+      {
+        "notes": null,
+        "opens_at": "2026-12-23T16:15",
+        "quota": "general",
+        "route": "AND-KLT-CHT-AMN-KVT",
+        "service_date": "2026-12-24",
+        "vessel": "HSC Parali"
+      },
+      {
+        "notes": null,
+        "opens_at": "2026-12-23T16:30",
+        "quota": "general",
+        "route": "AND-KLP-KVT",
+        "service_date": "2026-12-24",
+        "vessel": "HSC Valiyapani"
+      },
+      {
+        "notes": null,
+        "opens_at": "2026-12-23T16:45",
+        "quota": "general",
+        "route": "KVT-KDT-CHT-KVT",
+        "service_date": "2026-12-24",
+        "vessel": "HSC Skip Jack"
+      },
+      {
+        "notes": null,
+        "opens_at": "2026-12-23T17:00",
+        "quota": "general",
+        "route": "KDT-KLT-AGT-KVT",
+        "service_date": "2026-12-24",
+        "vessel": "HSC Blue Marlin"
+      }
+    ],
+    "changes": [],
+    "coverage_from": null,
+    "coverage_to": null,
+    "kind": "booking_notice",
+    "movements": [],
+    "summary": "Online booking opening times on 23 Dec for five HSC sailings on 24 Dec 2026.",
+    "vessel_days": [
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "06:30",
+            "port": "KVT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "AGT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "AMN"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "AGT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KVT"
+          }
+        ],
+        "date": "2026-12-24",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "HSC Cheriyapani"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": null,
+            "port": "AND"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KLT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "CHT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "AMN"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KVT"
+          }
+        ],
+        "date": "2026-12-24",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "HSC Parali"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": null,
+            "port": "AND"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KLP"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KVT"
+          }
+        ],
+        "date": "2026-12-24",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "HSC Valiyapani"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KVT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KDT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "CHT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KVT"
+          }
+        ],
+        "date": "2026-12-24",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "HSC Skip Jack"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KDT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KLT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "AGT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KVT"
+          }
+        ],
+        "date": "2026-12-24",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "HSC Blue Marlin"
+      }
+    ],
+    "vessels_covered": []
+  },
+  "result": {
+    "bookings": [
+      {
+        "notes": null,
+        "opens_at": "2026-12-23T16:00",
+        "quota": "general",
+        "route": "KVT-AGT-AMN-AGT-KVT",
+        "service_date": "2026-12-24",
+        "vessel": "CHERIYAPANI"
+      },
+      {
+        "notes": null,
+        "opens_at": "2026-12-23T16:15",
+        "quota": "general",
+        "route": "AND-KLT-CHT-AMN-KVT",
+        "service_date": "2026-12-24",
+        "vessel": "PARALI"
+      },
+      {
+        "notes": null,
+        "opens_at": "2026-12-23T16:30",
+        "quota": "general",
+        "route": "AND-KLP-KVT",
+        "service_date": "2026-12-24",
+        "vessel": "VALIYAPANI"
+      },
+      {
+        "notes": null,
+        "opens_at": "2026-12-23T16:45",
+        "quota": "general",
+        "route": "KVT-KDT-CHT-KVT",
+        "service_date": "2026-12-24",
+        "vessel": "SKIP_JACK"
+      },
+      {
+        "notes": null,
+        "opens_at": "2026-12-23T17:00",
+        "quota": "general",
+        "route": "KDT-KLT-AGT-KVT",
+        "service_date": "2026-12-24",
+        "vessel": "BLUE_MARLIN"
+      }
+    ],
+    "changes": [],
+    "coverage_from": null,
+    "coverage_to": null,
+    "kind": "booking_notice",
+    "movements": [],
+    "summary": "Online booking opening times on 23 Dec for five HSC sailings on 24 Dec 2026.",
+    "vessel_days": [
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "06:30",
+            "port": "KVT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "AGT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "AMN"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "AGT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KVT"
+          }
+        ],
+        "date": "2026-12-24",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "CHERIYAPANI"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": null,
+            "port": "AND"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KLT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "CHT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "AMN"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KVT"
+          }
+        ],
+        "date": "2026-12-24",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "PARALI"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": null,
+            "port": "AND"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KLP"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KVT"
+          }
+        ],
+        "date": "2026-12-24",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "VALIYAPANI"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KVT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KDT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "CHT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KVT"
+          }
+        ],
+        "date": "2026-12-24",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "SKIP_JACK"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KDT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KLT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "AGT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KVT"
+          }
+        ],
+        "date": "2026-12-24",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "BLUE_MARLIN"
+      }
+    ],
+    "vessels_covered": []
+  },
+  "source_ref": "irctc:923478228601933691:v1",
+  "status": "ok"
+}
