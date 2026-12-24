@@ -275,6 +275,7 @@
     "id": "922940486402539771",
     "last_changed_at": "2026-12-21T22:29:55Z",
     "last_hash": "8299468887a900cfb57c07962a37572ab29df11aa484ee23238628d382c25118",
+    "removed_at": "2026-12-24T19:01:27Z",
     "title": "Ticket booking information",
     "type": "ALERTS",
     "versions": 1
@@ -360,6 +361,7 @@
     "id": "923265268871465978",
     "last_changed_at": "2026-12-22T17:39:48Z",
     "last_hash": "f1b7e8cd2f60389d07bf2a9c5cd3b3a0aa25ebaf82c9b55fdf397db2975bc710",
+    "removed_at": "2026-12-24T19:01:27Z",
     "title": "Ticket booking information",
     "type": "ALERTS",
     "versions": 1
@@ -424,7 +426,18 @@
     "id": "923971945750333463",
     "last_changed_at": "2026-12-24T16:31:19Z",
     "last_hash": "1a2dadc6bd1a786e7d70e1cceff7d53abeaf3acd545e940d41b5749af3907ac6",
+    "removed_at": "2026-12-24T19:01:27Z",
     "title": "Ticket Booking Information",
+    "type": "ALERTS",
+    "versions": 1
+  },
+  "924008675052359154": {
+    "dir": "2026-12/924008675052359154",
+    "first_seen_at": "2026-12-24T19:01:27Z",
+    "id": "924008675052359154",
+    "last_changed_at": "2026-12-24T19:01:27Z",
+    "last_hash": "1cb9480b5522f64367dab73f2b91f5dff38e11074fcac600709c80767c758629",
+    "title": "Ticket booking information",
     "type": "ALERTS",
     "versions": 1
   }
