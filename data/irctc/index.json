@@ -370,6 +370,7 @@
     "id": "923478228601933691",
     "last_changed_at": "2026-12-23T10:49:49Z",
     "last_hash": "558f5d01fe84a80f4bda5c54c5d46dab7807172ba7461c04b3d2dd173d9130d4",
+    "removed_at": "2026-12-24T07:31:19Z",
     "title": "TICKET BOOKING TIME OF HSC’s on 24.12.2026",
     "type": "ALERTS",
     "versions": 1
@@ -380,7 +381,28 @@
     "id": "923618272461458402",
     "last_changed_at": "2026-12-23T17:01:38Z",
     "last_hash": "c08367a64af749780a601f9bb1195134afc7baf7685f77b931b81843be02b4f8",
+    "removed_at": "2026-12-24T07:31:19Z",
     "title": "Ticket Booking Information",
+    "type": "ALERTS",
+    "versions": 1
+  },
+  "923837080786701657": {
+    "dir": "2026-12/923837080786701657",
+    "first_seen_at": "2026-12-24T07:31:19Z",
+    "id": "923837080786701657",
+    "last_changed_at": "2026-12-24T07:31:19Z",
+    "last_hash": "218061d439f2267afc11cfb4e86dab2fcd1418e69597a910c21b132d82f791e5",
+    "title": "Ticket Booking Information",
+    "type": "ALERTS",
+    "versions": 1
+  },
+  "923837523000559728": {
+    "dir": "2026-12/923837523000559728",
+    "first_seen_at": "2026-12-24T07:31:19Z",
+    "id": "923837523000559728",
+    "last_changed_at": "2026-12-24T07:31:19Z",
+    "last_hash": "d20c835c77035f58c82e4c40f9e38545dc61086461db3b175dbcc20cbf67d150",
+    "title": "TICKET BOOKING TIME OF HSC’s on 25.12.2026",
     "type": "ALERTS",
     "versions": 1
   }
