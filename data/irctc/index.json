@@ -412,7 +412,18 @@
     "id": "923966394404440790",
     "last_changed_at": "2026-12-24T16:01:28Z",
     "last_hash": "8e9f6fd627040fcbf1a97002fcb977a870366c446cd327c8aebd5867073726f2",
+    "removed_at": "2026-12-24T16:31:19Z",
     "title": "Ticket Booking information",
+    "type": "ALERTS",
+    "versions": 1
+  },
+  "923971945750333463": {
+    "dir": "2026-12/923971945750333463",
+    "first_seen_at": "2026-12-24T16:31:19Z",
+    "id": "923971945750333463",
+    "last_changed_at": "2026-12-24T16:31:19Z",
+    "last_hash": "1a2dadc6bd1a786e7d70e1cceff7d53abeaf3acd545e940d41b5749af3907ac6",
+    "title": "Ticket Booking Information",
     "type": "ALERTS",
     "versions": 1
   }
