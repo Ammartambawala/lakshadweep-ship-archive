@@ -296,6 +296,7 @@
     "id": "923150050778178557",
     "last_changed_at": "2026-12-22T11:15:48Z",
     "last_hash": "c2f0a6be460f1c4cd35fb0ab32918a4ffd3a79ce667ba30596ead5d9aff30977",
+    "removed_at": "2026-12-25T19:01:28Z",
     "title": "Revised HSC Schedule from 22 DEC to 26 DEC 2026",
     "type": "ALERTS",
     "versions": 1
@@ -405,6 +406,7 @@
     "id": "923837523000559728",
     "last_changed_at": "2026-12-24T07:31:19Z",
     "last_hash": "d20c835c77035f58c82e4c40f9e38545dc61086461db3b175dbcc20cbf67d150",
+    "removed_at": "2026-12-25T19:01:28Z",
     "title": "TICKET BOOKING TIME OF HSC’s on 25.12.2026",
     "type": "ALERTS",
     "versions": 1
