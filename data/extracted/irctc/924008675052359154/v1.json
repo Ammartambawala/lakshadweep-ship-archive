@@ -1,0 +1,311 @@
+{
+  "extracted_at": "2026-12-25T17:52:49Z",
+  "model": "claude-opus-5-6",
+  "problems": [],
+  "prompt_version": "2026-12-21.1",
+  "published_at": "2026-12-25T00:10:35",
+  "raw_output": {
+    "bookings": [
+      {
+        "notes": "Modified schedule",
+        "opens_at": "2026-12-25T10:30",
+        "quota": "general",
+        "route": "KOCHI-KDT-KOCHI",
+        "service_date": "2026-12-26",
+        "vessel": "MV Lakshadweep Sea"
+      },
+      {
+        "notes": null,
+        "opens_at": "2026-12-25T11:00",
+        "quota": "general",
+        "route": "KOCHI-CHT-KLT-BTR-CHT-KLT-KOCHI",
+        "service_date": "2026-12-26",
+        "vessel": "MV Lagoons"
+      },
+      {
+        "notes": "Students EQ window 10:30-12:00 for travel from native islands to the mainland; school/college ID upload required. All bunk class tickets from the islands to the mainland are blocked for students.",
+        "opens_at": "2026-12-25T10:30",
+        "quota": "student",
+        "route": "KDT-KOCHI",
+        "service_date": "2026-12-27",
+        "vessel": "MV Lakshadweep Sea"
+      },
+      {
+        "notes": "Students EQ window 11:00-12:00 for travel from native islands to the mainland; school/college ID upload required. 160 bunk class tickets from the islands to the mainland are blocked for students.",
+        "opens_at": "2026-12-25T11:00",
+        "quota": "student",
+        "route": "CHT-KLT-BTR-CHT-KLT-KOCHI",
+        "service_date": "2026-12-27",
+        "vessel": "MV Lagoons"
+      }
+    ],
+    "changes": [],
+    "coverage_from": null,
+    "coverage_to": null,
+    "kind": "booking_notice",
+    "movements": [],
+    "summary": "Booking for MV Lakshadweep Sea (modified) and MV Lagoons ex-Kochi 26 Dec opens 25 Dec at 10:30 and 11:00, with Students EQ windows for island to mainland travel.",
+    "vessel_days": [
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-26",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Lakshadweep Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KDT"
+          }
+        ],
+        "date": "2026-12-27",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Lakshadweep Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-28",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Lakshadweep Sea"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-26",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Lagoons"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": null,
+            "port": "CHT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KLT"
+          }
+        ],
+        "date": "2026-12-27",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Lagoons"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": null,
+            "port": "BTR"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "CHT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KLT"
+          }
+        ],
+        "date": "2026-12-28",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Lagoons"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-29",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "MV Lagoons"
+      }
+    ],
+    "vessels_covered": []
+  },
+  "result": {
+    "bookings": [
+      {
+        "notes": "Modified schedule",
+        "opens_at": "2026-12-25T10:30",
+        "quota": "general",
+        "route": "KOCHI-KDT-KOCHI",
+        "service_date": "2026-12-26",
+        "vessel": "LAKSHADWEEP_SEA"
+      },
+      {
+        "notes": null,
+        "opens_at": "2026-12-25T11:00",
+        "quota": "general",
+        "route": "KOCHI-CHT-KLT-BTR-CHT-KLT-KOCHI",
+        "service_date": "2026-12-26",
+        "vessel": "LAGOONS"
+      },
+      {
+        "notes": "Students EQ window 10:30-12:00 for travel from native islands to the mainland; school/college ID upload required. All bunk class tickets from the islands to the mainland are blocked for students.",
+        "opens_at": "2026-12-25T10:30",
+        "quota": "student",
+        "route": "KDT-KOCHI",
+        "service_date": "2026-12-27",
+        "vessel": "LAKSHADWEEP_SEA"
+      },
+      {
+        "notes": "Students EQ window 11:00-12:00 for travel from native islands to the mainland; school/college ID upload required. 160 bunk class tickets from the islands to the mainland are blocked for students.",
+        "opens_at": "2026-12-25T11:00",
+        "quota": "student",
+        "route": "CHT-KLT-BTR-CHT-KLT-KOCHI",
+        "service_date": "2026-12-27",
+        "vessel": "LAGOONS"
+      }
+    ],
+    "changes": [],
+    "coverage_from": null,
+    "coverage_to": null,
+    "kind": "booking_notice",
+    "movements": [],
+    "summary": "Booking for MV Lakshadweep Sea (modified) and MV Lagoons ex-Kochi 26 Dec opens 25 Dec at 10:30 and 11:00, with Students EQ windows for island to mainland travel.",
+    "vessel_days": [
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-26",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "LAKSHADWEEP_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KDT"
+          }
+        ],
+        "date": "2026-12-27",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "LAKSHADWEEP_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-28",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "LAKSHADWEEP_SEA"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-26",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "LAGOONS"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": null,
+            "port": "CHT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KLT"
+          }
+        ],
+        "date": "2026-12-27",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "LAGOONS"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": null,
+            "port": "BTR"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "CHT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KLT"
+          }
+        ],
+        "date": "2026-12-28",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "LAGOONS"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2026-12-29",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "LAGOONS"
+      }
+    ],
+    "vessels_covered": []
+  },
+  "source_ref": "irctc:924008675052359154:v1",
+  "status": "ok"
+}
