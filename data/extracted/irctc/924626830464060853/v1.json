@@ -1,0 +1,77 @@
+{
+  "extracted_at": "2026-12-26T17:52:39Z",
+  "model": "claude-opus-5-6",
+  "problems": [],
+  "prompt_version": "2026-12-21.1",
+  "published_at": "2026-12-26T17:06:55",
+  "raw_output": {
+    "bookings": [
+      {
+        "notes": "Remaining tickets after accommodating students",
+        "opens_at": "2026-12-26T19:00",
+        "quota": "general",
+        "route": "KDT-KOCHI",
+        "service_date": "2026-12-27",
+        "vessel": "MV Lakshadweep Sea"
+      }
+    ],
+    "changes": [],
+    "coverage_from": null,
+    "coverage_to": null,
+    "kind": "booking_notice",
+    "movements": [],
+    "summary": "Remaining tickets on MV Lakshadweep Sea from Kadmat to Kochi on 27 Dec open for online booking on 26 Dec at 19:00.",
+    "vessel_days": [
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KDT"
+          }
+        ],
+        "date": "2026-12-27",
+        "note": "Sailing from Kadmat to Kochi; Kochi arrival date not stated",
+        "status": "scheduled",
+        "vessel": "MV Lakshadweep Sea"
+      }
+    ],
+    "vessels_covered": []
+  },
+  "result": {
+    "bookings": [
+      {
+        "notes": "Remaining tickets after accommodating students",
+        "opens_at": "2026-12-26T19:00",
+        "quota": "general",
+        "route": "KDT-KOCHI",
+        "service_date": "2026-12-27",
+        "vessel": "LAKSHADWEEP_SEA"
+      }
+    ],
+    "changes": [],
+    "coverage_from": null,
+    "coverage_to": null,
+    "kind": "booking_notice",
+    "movements": [],
+    "summary": "Remaining tickets on MV Lakshadweep Sea from Kadmat to Kochi on 27 Dec open for online booking on 26 Dec at 19:00.",
+    "vessel_days": [
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KDT"
+          }
+        ],
+        "date": "2026-12-27",
+        "note": "Sailing from Kadmat to Kochi; Kochi arrival date not stated",
+        "status": "scheduled",
+        "vessel": "LAKSHADWEEP_SEA"
+      }
+    ],
+    "vessels_covered": []
+  },
+  "source_ref": "irctc:924626830464060853:v1",
+  "status": "ok"
+}
