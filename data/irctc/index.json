@@ -439,6 +439,7 @@
     "id": "924008675052359154",
     "last_changed_at": "2026-12-24T19:01:27Z",
     "last_hash": "1cb9480b5522f64367dab73f2b91f5dff38e11074fcac600709c80767c758629",
+    "removed_at": "2026-12-26T19:01:43Z",
     "title": "Ticket booking information",
     "type": "ALERTS",
     "versions": 1
@@ -449,6 +450,7 @@
     "id": "924187845417396656",
     "last_changed_at": "2026-12-25T07:01:28Z",
     "last_hash": "6d96c0883fc3eccb4a7eb08694ce3747b00db36092d8a471877a2219253cc5de",
+    "removed_at": "2026-12-26T19:01:43Z",
     "title": "TICKET BOOKING TIME OF HSC’s on 26.12.2026",
     "type": "ALERTS",
     "versions": 1
