@@ -482,5 +482,15 @@
     "title": "Notice",
     "type": "ALERTS",
     "versions": 1
+  },
+  "924637724283700448": {
+    "dir": "2026-12/924637724283700448",
+    "first_seen_at": "2026-12-26T12:31:27Z",
+    "id": "924637724283700448",
+    "last_changed_at": "2026-12-26T12:31:27Z",
+    "last_hash": "f975c68712bb7219118de15fb62ab1b1f2c5c234b1c0c45bb1b29b2ed2b0d846",
+    "title": "Ticket Booking Information",
+    "type": "ALERTS",
+    "versions": 1
   }
 }
