@@ -504,5 +504,15 @@
     "title": "TICKET BOOKING TIME OF HSC’s on 28.12.2026 & 29.12.2026",
     "type": "ALERTS",
     "versions": 1
+  },
+  "925049645994544751": {
+    "dir": "2026-12/925049645994544751",
+    "first_seen_at": "2026-12-27T16:01:25Z",
+    "id": "925049645994544751",
+    "last_changed_at": "2026-12-27T16:01:25Z",
+    "last_hash": "52688d2f1aa2e39d624335eb7cd4b673b081ed7477024446dd6bf9dc40a4007d",
+    "title": "Notice",
+    "type": "ALERTS",
+    "versions": 1
   }
 }
