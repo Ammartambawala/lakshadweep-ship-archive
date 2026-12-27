@@ -1,0 +1,149 @@
+{
+  "extracted_at": "2026-12-27T17:52:48Z",
+  "model": "claude-opus-5-6",
+  "problems": [],
+  "prompt_version": "2026-12-21.1",
+  "published_at": "2026-12-27T21:07:02",
+  "raw_output": {
+    "bookings": [
+      {
+        "notes": "Remaining tickets after accommodating students",
+        "opens_at": "2026-12-27T22:30",
+        "quota": "general",
+        "route": "AND-KLP-KOCHI",
+        "service_date": "2026-12-28",
+        "vessel": "MV Corals"
+      },
+      {
+        "notes": "Remaining tickets after accommodating students",
+        "opens_at": "2026-12-27T22:30",
+        "quota": "general",
+        "route": "BTR-CHT-KLT-KOCHI",
+        "service_date": "2026-12-28",
+        "vessel": "MV Lagoons"
+      }
+    ],
+    "changes": [],
+    "coverage_from": null,
+    "coverage_to": null,
+    "kind": "booking_notice",
+    "movements": [],
+    "summary": "Remaining tickets from the islands to Kochi on MV Corals and MV Lagoons, sailing 28 Dec, open for online booking on 27 Dec at 22:30.",
+    "vessel_days": [
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": null,
+            "port": "AND"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KLP"
+          }
+        ],
+        "date": "2026-12-28",
+        "note": "Sailing from the islands to Kochi; Kochi arrival date not stated",
+        "status": "scheduled",
+        "vessel": "MV Corals"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": null,
+            "port": "BTR"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "CHT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KLT"
+          }
+        ],
+        "date": "2026-12-28",
+        "note": "Sailing from the islands to Kochi; Kochi arrival date not stated",
+        "status": "scheduled",
+        "vessel": "MV Lagoons"
+      }
+    ],
+    "vessels_covered": []
+  },
+  "result": {
+    "bookings": [
+      {
+        "notes": "Remaining tickets after accommodating students",
+        "opens_at": "2026-12-27T22:30",
+        "quota": "general",
+        "route": "AND-KLP-KOCHI",
+        "service_date": "2026-12-28",
+        "vessel": "CORALS"
+      },
+      {
+        "notes": "Remaining tickets after accommodating students",
+        "opens_at": "2026-12-27T22:30",
+        "quota": "general",
+        "route": "BTR-CHT-KLT-KOCHI",
+        "service_date": "2026-12-28",
+        "vessel": "LAGOONS"
+      }
+    ],
+    "changes": [],
+    "coverage_from": null,
+    "coverage_to": null,
+    "kind": "booking_notice",
+    "movements": [],
+    "summary": "Remaining tickets from the islands to Kochi on MV Corals and MV Lagoons, sailing 28 Dec, open for online booking on 27 Dec at 22:30.",
+    "vessel_days": [
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": null,
+            "port": "AND"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KLP"
+          }
+        ],
+        "date": "2026-12-28",
+        "note": "Sailing from the islands to Kochi; Kochi arrival date not stated",
+        "status": "scheduled",
+        "vessel": "CORALS"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": null,
+            "port": "BTR"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "CHT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KLT"
+          }
+        ],
+        "date": "2026-12-28",
+        "note": "Sailing from the islands to Kochi; Kochi arrival date not stated",
+        "status": "scheduled",
+        "vessel": "LAGOONS"
+      }
+    ],
+    "vessels_covered": []
+  },
+  "source_ref": "irctc:925049645994544751:v1",
+  "status": "ok"
+}
