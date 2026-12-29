@@ -569,5 +569,15 @@
     "title": "TICKET BOOKING TIME OF HSC’s on  30.12.2026 & 31.12.2026",
     "type": "ALERTS",
     "versions": 1
+  },
+  "925782445628041068": {
+    "dir": "2026-12/925782445628041068",
+    "first_seen_at": "2026-12-29T16:31:18Z",
+    "id": "925782445628041068",
+    "last_changed_at": "2026-12-29T16:31:18Z",
+    "last_hash": "98aa9ac2719a7a8b47a65d7433aeb2ab499aaf00e4cb0a60896aa6e653ea0ade",
+    "title": "Modified schedule of HSC SKIP JACK",
+    "type": "ALERTS",
+    "versions": 1
   }
 }
