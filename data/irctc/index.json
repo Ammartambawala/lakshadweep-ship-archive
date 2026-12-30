@@ -137,6 +137,7 @@
     "id": "922810753787365114",
     "last_changed_at": "2026-12-21T14:31:43Z",
     "last_hash": "d66882553360f6dc5d98ba1127bcdcb9294f74d02a50dcad5149950ac0366c05",
+    "removed_at": "2026-12-30T19:31:17Z",
     "title": "HSC Schedule from 22 DEC to 31 DEC 2026",
     "type": "ALERTS",
     "versions": 1
@@ -157,6 +158,7 @@
     "id": "922817614381057273",
     "last_changed_at": "2026-12-21T14:31:43Z",
     "last_hash": "35d9ccb2d966abf182e4e5e7fc41362187134f3f15b2517f3b05564353aa7378",
+    "removed_at": "2026-12-30T19:31:17Z",
     "title": "Ship Schedule from 21st DEC to 31st DEC 2026",
     "type": "ALERTS",
     "versions": 1
@@ -254,6 +256,7 @@
     "id": "922922541702023640",
     "last_changed_at": "2026-12-21T22:29:55Z",
     "last_hash": "b8d0c8f79bc398fe4a87ed9f0f5b6b54c1e7256c6387cdd267ac14ee3541cbdc",
+    "removed_at": "2026-12-30T19:31:17Z",
     "title": "Revised Ship Schedule from DEC 22 to 31 DEC 2026",
     "type": "ALERTS",
     "versions": 1
@@ -538,6 +541,7 @@
     "id": "925358701074384117",
     "last_changed_at": "2026-12-28T12:31:17Z",
     "last_hash": "e9d1b8323c64b0521d6d7bb372540c955f6cc14e532a9d4b3ffdfa879e91bbeb",
+    "removed_at": "2026-12-30T19:31:17Z",
     "title": "Ticket Booking Information",
     "type": "ALERTS",
     "versions": 1
@@ -548,6 +552,7 @@
     "id": "925358954347432145",
     "last_changed_at": "2026-12-28T12:31:17Z",
     "last_hash": "22728948623aaf36430ab608eba4b9b781cd0dde89024c686f318f779f1efcac",
+    "removed_at": "2026-12-30T19:31:17Z",
     "title": "Ticket Booking Information",
     "type": "ALERTS",
     "versions": 1
@@ -569,6 +574,7 @@
     "id": "925651825927589821",
     "last_changed_at": "2026-12-29T08:01:50Z",
     "last_hash": "208bec2cef13a6c08f2988dcb84df959e2aabcc5d1d441b4d5f619114900e5ec",
+    "removed_at": "2026-12-30T19:31:17Z",
     "title": "TICKET BOOKING TIME OF HSC’s on  30.12.2026 & 31.12.2026",
     "type": "ALERTS",
     "versions": 1
@@ -579,6 +585,7 @@
     "id": "925782445628041068",
     "last_changed_at": "2026-12-29T16:31:18Z",
     "last_hash": "98aa9ac2719a7a8b47a65d7433aeb2ab499aaf00e4cb0a60896aa6e653ea0ade",
+    "removed_at": "2026-12-30T19:31:17Z",
     "title": "Modified schedule of HSC SKIP JACK",
     "type": "ALERTS",
     "versions": 1
