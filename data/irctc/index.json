@@ -582,5 +582,15 @@
     "title": "Modified schedule of HSC SKIP JACK",
     "type": "ALERTS",
     "versions": 1
+  },
+  "925997709598632695": {
+    "dir": "2026-12/925997709598632695",
+    "first_seen_at": "2026-12-30T06:31:16Z",
+    "id": "925997709598632695",
+    "last_changed_at": "2026-12-30T06:31:16Z",
+    "last_hash": "ae2d0affbbe38c2023e0434cccdfd39c25e9fa6951e6d48ca163b5cbea342793",
+    "title": "Ticket Booking Information",
+    "type": "ALERTS",
+    "versions": 1
   }
 }

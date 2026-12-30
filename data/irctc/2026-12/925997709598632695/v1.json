@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2026-12-30T06:31:16Z",
+  "item": {
+    "announcementType": "ALERTS",
+    "description": "Online ship ticket booking for the Ship MV Lakshadweep Sea , EX- Kochi on 01.01.2027, will be opened on 31.12.2026 at 1030 Hrs\n01.01.2027 KCH\n02.01.2027 KLT CHT BTR\n03.01.2027 KCH\nOnline ship ticket booking for the Ship MV Lagoons, EX- Kochi on 02.01.2027, will be opened on 31.12.2026 at 1100 Hrs\n02.01.2027 KCH\n03.01.2027 KLP AND\n04.01.2027 KCH\n\nOnline ship ticket booking for the Ship MV Corals, EX- Kochi on 02.01.2027, will be opened on 31.12.2026 at 1200 Hrs\n02.01.2027 KCH\n03.01.2027 MCY\n04.01.2027 KCH\n",
+    "documentUrl": null,
+    "id": "925997709598632695",
+    "isActive": true,
+    "title": "Ticket Booking Information",
+    "updatedAt": "2026-12-30T11:54:18.178379",
+    "visibleFrom": "2026-12-30T00:00:00"
+  },
+  "version": 1
+}
