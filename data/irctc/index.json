@@ -619,5 +619,15 @@
     "title": "IMPORTANT NOTICE TO ALL PASSENGERS",
     "type": "ALERTS",
     "versions": 1
+  },
+  "926368460503752947": {
+    "dir": "2026-12/926368460503752947",
+    "first_seen_at": "2026-12-31T07:01:29Z",
+    "id": "926368460503752947",
+    "last_changed_at": "2026-12-31T07:01:29Z",
+    "last_hash": "a469e4d242767cc2421d1ca8d05beba4b402df61cf4dcc1ef8409e4b7c5e45be",
+    "title": "TICKET BOOKING TIME OF HSC’s on  01.01.2027 & 02.01.2027",
+    "type": "ALERTS",
+    "versions": 1
   }
 }
