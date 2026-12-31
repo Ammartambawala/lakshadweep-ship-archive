@@ -1,0 +1,375 @@
+{
+  "extracted_at": "2026-12-31T17:52:41Z",
+  "model": "claude-opus-5-6",
+  "problems": [],
+  "prompt_version": "2026-12-21.1",
+  "published_at": "2026-12-31T12:27:32",
+  "raw_output": {
+    "bookings": [
+      {
+        "notes": null,
+        "opens_at": "2026-12-31T16:30",
+        "quota": "general",
+        "route": "KVT-AGT-KDT-AGT-KVT",
+        "service_date": "2027-01-01",
+        "vessel": "HSC Parali"
+      },
+      {
+        "notes": null,
+        "opens_at": "2026-12-31T16:45",
+        "quota": "general",
+        "route": "KVT-AMN-AND-KLP",
+        "service_date": "2027-01-01",
+        "vessel": "HSC Cheriyapani"
+      },
+      {
+        "notes": null,
+        "opens_at": "2026-12-31T17:00",
+        "quota": "general",
+        "route": "KLP-KOCHI",
+        "service_date": "2027-01-02",
+        "vessel": "HSC Cheriyapani"
+      },
+      {
+        "notes": "No date on this line; read as 1 Jan because only the Cheriyapani KLP-KOCHI line is marked 02.01.2027",
+        "opens_at": "2026-12-31T17:15",
+        "quota": "general",
+        "route": "KVT-KLT-CHT-KVT",
+        "service_date": "2027-01-01",
+        "vessel": "HSC Skip Jack"
+      },
+      {
+        "notes": "No date on this line; read as 1 Jan because only the Cheriyapani KLP-KOCHI line is marked 02.01.2027",
+        "opens_at": "2026-12-31T17:30",
+        "quota": "general",
+        "route": "KVT-KLP-KVT",
+        "service_date": "2027-01-01",
+        "vessel": "HSC Blue Marlin"
+      }
+    ],
+    "changes": [],
+    "coverage_from": null,
+    "coverage_to": null,
+    "kind": "booking_notice",
+    "movements": [],
+    "summary": "Booking for the 1 and 2 Jan HSC sailings opens 31 Dec: Parali 16:30, Cheriyapani 16:45 (KLP-KOCHI on 2 Jan 17:00), Skip Jack 17:15, Blue Marlin 17:30.",
+    "vessel_days": [
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "06:30",
+            "port": "KVT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "AGT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KDT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "AGT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KVT"
+          }
+        ],
+        "date": "2027-01-01",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "HSC Parali"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KVT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "AMN"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "AND"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KLP"
+          }
+        ],
+        "date": "2027-01-01",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "HSC Cheriyapani"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KLP"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2027-01-02",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "HSC Cheriyapani"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KVT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KLT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "CHT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KVT"
+          }
+        ],
+        "date": "2027-01-01",
+        "note": "No date on this line; read as 1 Jan because only the Cheriyapani KLP-KOCHI line is marked 02.01.2027",
+        "status": "scheduled",
+        "vessel": "HSC Skip Jack"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KVT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KLP"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KVT"
+          }
+        ],
+        "date": "2027-01-01",
+        "note": "No date on this line; read as 1 Jan because only the Cheriyapani KLP-KOCHI line is marked 02.01.2027",
+        "status": "scheduled",
+        "vessel": "HSC Blue Marlin"
+      }
+    ],
+    "vessels_covered": []
+  },
+  "result": {
+    "bookings": [
+      {
+        "notes": null,
+        "opens_at": "2026-12-31T16:30",
+        "quota": "general",
+        "route": "KVT-AGT-KDT-AGT-KVT",
+        "service_date": "2027-01-01",
+        "vessel": "PARALI"
+      },
+      {
+        "notes": null,
+        "opens_at": "2026-12-31T16:45",
+        "quota": "general",
+        "route": "KVT-AMN-AND-KLP",
+        "service_date": "2027-01-01",
+        "vessel": "CHERIYAPANI"
+      },
+      {
+        "notes": null,
+        "opens_at": "2026-12-31T17:00",
+        "quota": "general",
+        "route": "KLP-KOCHI",
+        "service_date": "2027-01-02",
+        "vessel": "CHERIYAPANI"
+      },
+      {
+        "notes": "No date on this line; read as 1 Jan because only the Cheriyapani KLP-KOCHI line is marked 02.01.2027",
+        "opens_at": "2026-12-31T17:15",
+        "quota": "general",
+        "route": "KVT-KLT-CHT-KVT",
+        "service_date": "2027-01-01",
+        "vessel": "SKIP_JACK"
+      },
+      {
+        "notes": "No date on this line; read as 1 Jan because only the Cheriyapani KLP-KOCHI line is marked 02.01.2027",
+        "opens_at": "2026-12-31T17:30",
+        "quota": "general",
+        "route": "KVT-KLP-KVT",
+        "service_date": "2027-01-01",
+        "vessel": "BLUE_MARLIN"
+      }
+    ],
+    "changes": [],
+    "coverage_from": null,
+    "coverage_to": null,
+    "kind": "booking_notice",
+    "movements": [],
+    "summary": "Booking for the 1 and 2 Jan HSC sailings opens 31 Dec: Parali 16:30, Cheriyapani 16:45 (KLP-KOCHI on 2 Jan 17:00), Skip Jack 17:15, Blue Marlin 17:30.",
+    "vessel_days": [
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": "06:30",
+            "port": "KVT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "AGT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KDT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "AGT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KVT"
+          }
+        ],
+        "date": "2027-01-01",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "PARALI"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KVT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "AMN"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "AND"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KLP"
+          }
+        ],
+        "date": "2027-01-01",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "CHERIYAPANI"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KLP"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KOCHI"
+          }
+        ],
+        "date": "2027-01-02",
+        "note": null,
+        "status": "scheduled",
+        "vessel": "CHERIYAPANI"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KVT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KLT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "CHT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KVT"
+          }
+        ],
+        "date": "2027-01-01",
+        "note": "No date on this line; read as 1 Jan because only the Cheriyapani KLP-KOCHI line is marked 02.01.2027",
+        "status": "scheduled",
+        "vessel": "SKIP_JACK"
+      },
+      {
+        "calls": [
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KVT"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KLP"
+          },
+          {
+            "arr": null,
+            "dep": null,
+            "port": "KVT"
+          }
+        ],
+        "date": "2027-01-01",
+        "note": "No date on this line; read as 1 Jan because only the Cheriyapani KLP-KOCHI line is marked 02.01.2027",
+        "status": "scheduled",
+        "vessel": "BLUE_MARLIN"
+      }
+    ],
+    "vessels_covered": []
+  },
+  "source_ref": "irctc:926368460503752947:v1",
+  "status": "ok"
+}
