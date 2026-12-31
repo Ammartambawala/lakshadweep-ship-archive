@@ -95,6 +95,7 @@
     "id": "913433131411699799",
     "last_changed_at": "2026-12-21T14:31:43Z",
     "last_hash": "0d2041a06330e578813b5cacd1504398bfe7d8dbd02828c237880909923ecc40",
+    "removed_at": "2026-12-31T18:31:17Z",
     "title": "SHIP SCHEDULE DECEMBER 2026",
     "type": "ALERTS",
     "versions": 1
@@ -606,6 +607,7 @@
     "id": "926090593618338942",
     "last_changed_at": "2026-12-30T13:01:32Z",
     "last_hash": "6979923ddb1f5b5d27d566aed5e5b9b952f208a9e8810bdd22bc7c36c5dd5e04",
+    "removed_at": "2026-12-31T18:31:17Z",
     "title": "TICKET BOOKING TIME OF HSC’s on  31.12.2026",
     "type": "ALERTS",
     "versions": 1
@@ -616,6 +618,7 @@
     "id": "926160700461787363",
     "last_changed_at": "2026-12-30T17:31:21Z",
     "last_hash": "64821ad6e16bf9848186e709815828d77bfe79e043381424f56e4280d5e05280",
+    "removed_at": "2026-12-31T18:31:17Z",
     "title": "IMPORTANT NOTICE TO ALL PASSENGERS",
     "type": "ALERTS",
     "versions": 1
@@ -637,6 +640,16 @@
     "last_changed_at": "2026-12-31T13:01:28Z",
     "last_hash": "59c1e4672d9c569cc67a2b91f4ad0fe4a2e33d154435d021ee1672473861366a",
     "title": "Additional Schedule of  HSC BLACK MARLIN  on  01.01.2027",
+    "type": "ALERTS",
+    "versions": 1
+  },
+  "926542495149695600": {
+    "dir": "2026-12/926542495149695600",
+    "first_seen_at": "2026-12-31T18:31:17Z",
+    "id": "926542495149695600",
+    "last_changed_at": "2026-12-31T18:31:17Z",
+    "last_hash": "bd260740902efef75072cb161ddf7435531fc1a8bf3fafa64b79586445913f67",
+    "title": "HSC BLUE MARLIN",
     "type": "ALERTS",
     "versions": 1
   }
