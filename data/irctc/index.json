@@ -629,5 +629,15 @@
     "title": "TICKET BOOKING TIME OF HSC’s on  01.01.2027 & 02.01.2027",
     "type": "ALERTS",
     "versions": 1
+  },
+  "926452915784360691": {
+    "dir": "2026-12/926452915784360691",
+    "first_seen_at": "2026-12-31T13:01:28Z",
+    "id": "926452915784360691",
+    "last_changed_at": "2026-12-31T13:01:28Z",
+    "last_hash": "59c1e4672d9c569cc67a2b91f4ad0fe4a2e33d154435d021ee1672473861366a",
+    "title": "Additional Schedule of  HSC BLACK MARLIN  on  01.01.2027",
+    "type": "ALERTS",
+    "versions": 1
   }
 }
