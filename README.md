@@ -32,7 +32,7 @@ The GitHub Actions workflow in `.github/workflows/fetch.yml` runs this every 30 
 
 ## The schedule database
 
-Download the latest `lakshadweep.sqlite` from the [database release](../../releases/tag/database). It is rebuilt once a day, after the daily extraction. Open it with any SQLite tool, for example [DB Browser for SQLite](https://sqlitebrowser.org/) or `sqlite3`.
+Download the latest `lakshadweep.sqlite` from the [database release](../../releases/tag/database). It is rebuilt once a week, after the Monday evening extraction. Open it with any SQLite tool, for example [DB Browser for SQLite](https://sqlitebrowser.org/) or `sqlite3`.
 
 The main table is `od_connection`: one row per origin, destination, date and vessel.
 
@@ -60,8 +60,8 @@ Other tables: `trip` and `trip_call` (each voyage with all its stops), `vessel_d
 
 ### How it is built
 
-1. **Extract, once a day.** A scheduled Claude task (run under the owner's Claude plan, so there is no API key and no per-call bill) does the reading:
-   - `python -m extractor.work prepare` writes `work/` with every alert version not yet extracted and up to 250 relevant Telegram posts from 1 Jan 2025 on, newest first, in batches of 25 (older posts stay in the raw archive but are not extracted). A keyword filter first drops cargo, helicopter and other posts. Schedule PDFs come with their `pdftotext -layout` text.
+1. **Extract, once a week (Monday evening, IST).** A scheduled Claude task (run under the owner's Claude plan, so there is no API key and no per-call bill) does the reading:
+   - `python -m extractor.work prepare` writes `work/` with every alert version not yet extracted and up to 400 relevant Telegram posts from 1 Jan 2025 on, newest first, in batches of 25 (older posts stay in the raw archive but are not extracted). A keyword filter first drops cargo, helicopter and other posts. Schedule PDFs come with their `pdftotext -layout` text.
    - Claude follows `work/INSTRUCTIONS.md` (the rules in `extractor/prompts.py` plus a fixed JSON schema) and writes one answer per task to `work/out/`.
    - `python -m extractor.work ingest` checks every answer in code (known ports and vessels, valid times and dates, dates inside the schedule's range), drops records that cannot be read, keeps the problems for review, and saves the results under `data/extracted/`.
    - The task commits `data/extracted/` and pushes. That triggers the **Build database** workflow, which runs step 2 and uploads the database.
@@ -79,7 +79,7 @@ Other tables: `trip` and `trip_call` (each voyage with all its stops), `vessel_d
 
 ### Changing to the API later
 
-If the database needs to be fresher than daily, the same prompt and schema can be sent to the Anthropic API from the 30-minute workflow. That needs an API key as a repository secret and costs roughly $2 a month at the current volume (see the design doc).
+If the database needs to be fresher than weekly, the same prompt and schema can be sent to the Anthropic API from the 30-minute workflow. That needs an API key as a repository secret and costs roughly $2 a month at the current volume (see the design doc).
 
 ## Credits
 
