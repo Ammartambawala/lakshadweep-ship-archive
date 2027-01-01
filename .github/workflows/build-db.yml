@@ -1,7 +1,7 @@
 name: Build database
 
 # Rebuilds lakshadweep.sqlite from the raw archive and data/extracted/ and
-# uploads it to the "database" release. Runs when the daily extraction task
+# uploads it to the "database" release. Runs when the weekly extraction task
 # pushes new extractions, or by hand.
 on:
   push:
@@ -34,6 +34,6 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh release view database >/dev/null 2>&1 || gh release create database --title "Schedule database" \
-            --notes "lakshadweep.sqlite is rebuilt after each daily extraction. See the README for the tables."
+            --notes "lakshadweep.sqlite is rebuilt after each weekly extraction. See the README for the tables."
           gh release upload database lakshadweep.sqlite --clobber
           echo "Built: $(cat stats.json)" >> "$GITHUB_STEP_SUMMARY"

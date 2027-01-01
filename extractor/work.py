@@ -1,8 +1,8 @@
 """Extraction done by a Claude session instead of the API.
 
-A scheduled Claude task runs this once a day (see README):
+A scheduled Claude task runs this once a week, on Monday evening (see README):
 
-    python -m extractor.work prepare            # write work/ with today's tasks
+    python -m extractor.work prepare            # write work/ with the tasks since the last run
     ... Claude reads work/INSTRUCTIONS.md and each task, writes work/out/<task>.json ...
     python -m extractor.work ingest             # validate and save into data/extracted/
 
@@ -146,7 +146,7 @@ def main(argv=None) -> int:
     ap = argparse.ArgumentParser()
     sub = ap.add_subparsers(dest="cmd", required=True)
     p = sub.add_parser("prepare")
-    p.add_argument("--telegram-limit", type=int, default=250, help="relevant Telegram posts per run (newest first)")
+    p.add_argument("--telegram-limit", type=int, default=400, help="relevant Telegram posts per run (newest first)")
     p.add_argument("--irctc-limit", type=int, default=None)
     p.add_argument("--reextract", action="store_true", help="redo items extracted with an older prompt version")
     i = sub.add_parser("ingest")
