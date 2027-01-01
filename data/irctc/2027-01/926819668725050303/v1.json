@@ -1,0 +1,14 @@
+{
+  "fetched_at": "2027-01-01T13:01:37Z",
+  "item": {
+    "announcementType": "ALERTS",
+    "description": "NOTICE\n\nREVISED AND MODIFIED BOARDING TIME – MV CORALS SAILING ON 02.01.2027\n\nThe boarding slots for MV CORALS have been revised. The revised boarding schedule is as follows:\n\nExisting Boarding Slots | Revised Boarding Slots\n0830 hrs – 0930 hrs     | 1600 hrs – 1700 hrs\n0930 hrs – 1030 hrs      | 1700 hrs – 1800 hrs\n1030 hrs – 1100 hrs       | 1800 hrs – 1830 hrs\n\nPassengers are requested to report to the Passenger Reporting Centre (PRC), Kochi, strictly according to their revised boarding slots.\n\nPassenger Reporting Centre (PRC)\nKochi",
+    "documentUrl": null,
+    "id": "926819668725050303",
+    "isActive": true,
+    "title": "REVISED AND MODIFIED BOARDING TIME – MV CORALS SAILING ON 02.01.2027",
+    "updatedAt": "2027-01-01T18:20:28.504154",
+    "visibleFrom": "2027-01-01T00:00:00"
+  },
+  "version": 1
+}
