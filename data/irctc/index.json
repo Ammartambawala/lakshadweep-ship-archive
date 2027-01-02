@@ -674,5 +674,15 @@
     "title": "REVISED AND MODIFIED BOARDING TIME – MV CORALS SAILING ON 02.01.2027",
     "type": "ALERTS",
     "versions": 1
+  },
+  "927088040004003798": {
+    "dir": "2027-01/927088040004003798",
+    "first_seen_at": "2027-01-02T07:01:21Z",
+    "id": "927088040004003798",
+    "last_changed_at": "2027-01-02T07:01:21Z",
+    "last_hash": "fd573816d90fbb1e5ca51ce551f91b162bd969c4a2015c0f093177accfb40558",
+    "title": "TICKET BOOKING TIME OF HSC’s on   03.01.2027",
+    "type": "ALERTS",
+    "versions": 1
   }
 }
